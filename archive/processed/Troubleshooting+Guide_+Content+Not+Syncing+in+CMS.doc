@@ -1,0 +1,370 @@
+Date: Thu, 4 Jun 2026 04:49:32 +0000 (UTC)
+Message-ID: <1614573018.69.1780548572943@aa06537f179a>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_68_123145348.1780548572943"
+
+------=_Part_68_123145348.1780548572943
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Troubleshooting Guide: Content Not Syncing in CMS</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Troubleshooting Guide: Content Not Syncing in CMS</h1>
+    <div class=3D"Section1">
+        <p>This guide provides a step-by-step approach to diagnosing and re=
+solving content syncing issues for Windows and Android devices running the =
+CMS application on <a class=3D"external-link" href=3D"https://cms.lmx.ai/" =
+rel=3D"nofollow"><strong>CMS Platform</strong></a>.<br><br><a href=3D"https=
+://movingwallshub.atlassian.net/wiki/external/NzY3YzU2YWY0YjIyNDI0Njg2NTZkY=
+zIxYzExNjk2MjY" rel=3D"nofollow">Root Cause Analysis: Old Content Still Pla=
+ying on CMS-Connected Screens</a></p>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-VerifyInternetConnect=
+ivity"><strong>Verify Internet Connectivity</strong></h2>
+<p><strong>Step 1:</strong> Check if the device is connected to the interne=
+t (Wi-Fi, Ethernet, or Mobile Data).<br><strong>Step 2:</strong> Open a web=
+ browser and try accessing <a class=3D"external-link" href=3D"https://www.g=
+oogle.com" rel=3D"nofollow"><strong>Google.com</strong></a> and <a class=3D=
+"external-link" href=3D"https://cms.lmx.ai/" rel=3D"nofollow"><strong>CMS P=
+latform</strong></a>.<br><strong>Step 3:</strong> Run a speed test to ensur=
+e stable bandwidth.<br><strong>Step 4:</strong> Restart the router or switc=
+h to another network to rule out connectivity issues.<br><strong>Step 5:</s=
+trong> If the connection is unstable, contact the network administrator for=
+ troubleshooting.</p>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-ConfirmCMSPlatformAcc=
+essibility"><strong>Confirm CMS Platform Accessibility</strong></h2>
+<p><strong>Step 1:</strong> Open a browser and go to <a class=3D"external-l=
+ink" href=3D"https://cms.lmx.ai/" rel=3D"nofollow"><strong>CMS Platform</st=
+rong></a>.<br><strong>Step 2:</strong> Log in with valid credentials.<br><s=
+trong>Step 3:</strong> If the website is inaccessible:</p>
+<ul>
+<li>
+<p>Check for CMS downtime or maintenance updates.</p></li>
+<li>
+<p>Try accessing from another device on the same network.</p></li>
+<li>
+<p>Use a mobile hotspot to rule out network restrictions.</p></li>
+</ul>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-DisableFirewall&amp;S=
+ecurityRestrictions"><strong>Disable Firewall &amp; Security Restrictions</=
+strong></h2>
+<p>=F0=9F=94=B9 <strong>For Windows Players:</strong></p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Open <strong>Windows Defender Firewall</strong>=
+ via the Control Panel.</p></li>
+<li>
+<p><strong>Step 2:</strong> Click <strong>"Allow an app through Windows Fir=
+ewall."</strong></p></li>
+<li>
+<p><strong>Step 3:</strong> Ensure the CMS application is added to the allo=
+w list.</p></li>
+<li>
+<p><strong>Step 4:</strong> Temporarily disable firewall and antivirus soft=
+ware, then restart the CMS app.</p></li>
+</ul>
+<p>=F0=9F=94=B9 <strong>For Android Players:</strong></p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Disable any VPN, security, or firewall apps tha=
+t might block CMS connectivity.</p></li>
+<li>
+<p><strong>Step 2:</strong> Test the application again after disabling secu=
+rity restrictions.</p></li>
+</ul>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-RestarttheCMSApplicat=
+ion&amp;Device"><strong>Restart the CMS Application &amp; Device</strong></=
+h2>
+<p><strong>Step 1:</strong> Close the CMS application completely (End task =
+in Task Manager on Windows).<br><strong>Step 2:</strong> Restart the device=
+ (Windows or Android).<br><strong>Step 3:</strong> Relaunch the CMS applica=
+tion and check if content syncs.</p>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-VerifyContentScheduli=
+ng&amp;SyncStatusinCMS"><strong>Verify Content Scheduling &amp; Sync Status=
+ in CMS</strong></h2>
+<p><strong>Step 1:</strong> Log into <a class=3D"external-link" href=3D"htt=
+ps://cms.lmx.ai/" rel=3D"nofollow"><strong>CMS Platform</strong></a>.<br><s=
+trong>Step 2:</strong> Check if the content is properly scheduled under the=
+ "Content" or "Playlist" section.<br><strong>Step 3:</strong> Verify the as=
+signed playlist is <strong>published and active</strong>.<br><strong>Step 4=
+:</strong> Check the last sync time on the CMS dashboard: If it hasn=E2=80=
+=99t been updated recently, manually trigger a sync.</p>
+<p><strong>Step 5:</strong> If content isn=E2=80=99t updating, <strong>repu=
+blish</strong> the playlist and check for any errors.</p>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-ConfirmOnlineStatus">=
+<strong>Confirm Online Status</strong></h2>
+<p><strong>Step 1:</strong> Open the CMS dashboard and navigate to the <str=
+ong>Devices or Players</strong> section.<br><strong>Step 2:</strong> Verify=
+ if the player is listed as <strong>Online</strong>.<br><strong>Step 3:</st=
+rong> If the player appears <strong>Offline</strong>:</p>
+<ul>
+<li>
+<p>Check its network connection.</p></li>
+<li>
+<p>Restart the player and reattempt registration.</p></li>
+<li>
+<p>Ensure it is assigned to the correct CMS server.</p></li>
+</ul>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-CheckLocalStorageAvai=
+lability"><strong>Check Local Storage Availability</strong></h2>
+<p>=F0=9F=94=B9 <strong>For Windows Players:</strong></p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Open <strong>File Explorer</strong> and check a=
+vailable storage on the drive where the CMS application is installed.</p></=
+li>
+<li>
+<p><strong>Step 2:</strong> If space is low, delete old content files to fr=
+ee up storage.</p></li>
+</ul>
+<p>=F0=9F=94=B9 <strong>For Android Players:</strong></p>
+<ul>
+<li>
+<p><strong>Step 1:</strong> Go to <strong>Settings &gt; Storage</strong> an=
+d check available space.</p></li>
+<li>
+<p><strong>Step 2:</strong> If storage is nearly full, clear cache and remo=
+ve unnecessary files.</p></li>
+</ul>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-UpdateCMSApplication&=
+amp;SystemSoftware"><strong>Update CMS Application &amp; System Software</s=
+trong></h2>
+<p><strong>Step 1:</strong> Check for updates in the CMS application (Windo=
+ws or Android).<br><strong>Step 2:</strong> If an update is available, inst=
+all it and restart the device.<br><strong>Step 3:</strong> Ensure the <stro=
+ng>Windows OS</strong> or <strong>Android system</strong> is updated to the=
+ latest version.</p>
+<p></p>
+<h2 id=3D"TroubleshootingGuide:ContentNotSyncinginCMS-ContactSupport(IfIssu=
+ePersists)"><strong>Contact Support (If Issue Persists)</strong></h2>
+<p>If the issue is still not resolved, provide the following details to the=
+ support team:<br><strong>Device type</strong> (Windows or Android)<br><str=
+ong>CMS application version</strong><br><strong>Network connection status</=
+strong><br><strong>Error messages (if any)</strong><br><strong>Screenshots =
+or screen recordings of the issue</strong></p>
+<p><strong>Submit a ticket via your support portal or email support at</str=
+ong> <a class=3D"external-link" href=3D"mailto:support@movingwalls.com" rel=
+=3D"nofollow"><strong>support@movingwalls.com</strong></a> with the collect=
+ed information.</p>
+    </div>
+</body>
+</html>
+------=_Part_68_123145348.1780548572943--

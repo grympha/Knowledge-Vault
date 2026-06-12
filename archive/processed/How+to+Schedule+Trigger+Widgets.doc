@@ -1,0 +1,512 @@
+Date: Thu, 4 Jun 2026 04:47:15 +0000 (UTC)
+Message-ID: <1841325779.61.1780548435259@aa06537f179a>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_60_1840220375.1780548435259"
+
+------=_Part_60_1840220375.1780548435259
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>How to Schedule Trigger Widgets</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>How to Schedule Trigger Widgets</h1>
+    <div class=3D"Section1">
+        <h2 id=3D"HowtoScheduleTriggerWidgets-SchedulingWeather/Temperature=
+TriggerWidgets"><strong>Scheduling Weather/Temperature Trigger Widgets</str=
+ong></h2>
+<p><strong>Weather Trigger, trigger-based scheduling rule</strong> that act=
+ivates content only when specific <strong>weather conditions</strong> are d=
+etected, such as:</p>
+<ul>
+<li>
+<p>Rain</p></li>
+<li>
+<p>Clear skies</p></li>
+<li>
+<p>Cloudy or stormy weather</p></li>
+</ul>
+<p><strong>Temperature Trigger</strong> type of <strong>trigger rule</stron=
+g> similar to the Weather Trigger, but based on <strong>temperature thresho=
+lds</strong> instead of weather conditions.</p>
+<ul>
+<li>
+<p>Example triggers:</p>
+<ul>
+<li>
+<p>When temperature <strong>exceeds 30=C2=B0C</strong> (e.g., show cold bev=
+erage ad)</p></li>
+<li>
+<p>When temperature <strong>drops below 15=C2=B0C</strong> (e.g., show heat=
+er promotion)</p></li>
+</ul></li>
+</ul>
+<h2 id=3D"HowtoScheduleTriggerWidgets-Steps"><strong>Steps</strong></h2>
+<ol start=3D"1">
+<li>
+<p>Log in to the CMS =E2=80=93 Go to <a class=3D"external-link" href=3D"htt=
+ps://cms.movingwalls.com/" rel=3D"nofollow"><u>https://cms.movingwalls.com/=
+</u></a> and enter your credentials.</p></li>
+<li>
+<p>Go to the Storage Page or =E2=80=9CCreate=E2=80=9D section if the user i=
+s in the =E2=80=9CScheduled Content=E2=80=9D page.</p></li>
+<li>
+<p>Go to the <strong>Widget Tab</strong> =E2=80=93 Click on the =E2=80=9CWi=
+dgets=E2=80=9D tab located in the top right corner to select preference wid=
+get.</p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-center-wrapper c=
+onfluence-embedded-manual-size"><img class=3D"confluence-embedded-image ima=
+ge-center" width=3D"760" loading=3D"lazy" src=3D"https://movingwallshub.atl=
+assian.net/wiki/download/thumbnails/160171897/AD_4nXcm1CDDz1-DusnhYLGS8gzMY=
+N2nhfASGcT-iP5UNr2UBLYch20ArJkYpB8A3HN3mm7ptkhcGnXWTcCLnRZSvSwaiJLOXjjxcASy=
+Myit9cnIUjp0ru0k1zNqv0UaYisLvhRVG6oG%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?versi=
+on=3D1&amp;modificationDate=3D1761895308527&amp;cacheVersion=3D1&amp;api=3D=
+v2" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download/at=
+tachments/160171897/AD_4nXcm1CDDz1-DusnhYLGS8gzMYN2nhfASGcT-iP5UNr2UBLYch20=
+ArJkYpB8A3HN3mm7ptkhcGnXWTcCLnRZSvSwaiJLOXjjxcASyMyit9cnIUjp0ru0k1zNqv0UaYi=
+sLvhRVG6oG%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&amp;modificationDat=
+e=3D1761895308527&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"131" da=
+ta-width=3D"991" data-unresolved-comment-count=3D"0" data-linked-resource-i=
+d=3D"160171952" data-linked-resource-version=3D"1" data-linked-resource-typ=
+e=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXcm1CDDz1-Dusnh=
+YLGS8gzMYN2nhfASGcT-iP5UNr2UBLYch20ArJkYpB8A3HN3mm7ptkhcGnXWTcCLnRZSvSwaiJL=
+OXjjxcASyMyit9cnIUjp0ru0k1zNqv0UaYisLvhRVG6oG?key=3DJ1hmHCAsv3Ho2WVhjTQysuW=
+r" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-linked-=
+resource-content-type=3D"image/png" data-linked-resource-container-id=3D"16=
+0171897" data-linked-resource-container-version=3D"1" data-media-id=3D"3b43=
+643e-1cb9-4109-873d-64892ca649a5" data-media-type=3D"file"></span>
+<ol start=3D"4">
+<li>
+<p>Select the chosen weather based widgets</p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-left-wrapper con=
+fluence-embedded-manual-size"><img class=3D"confluence-embedded-image image=
+-left" width=3D"579" loading=3D"lazy" src=3D"https://movingwallshub.atlassi=
+an.net/wiki/download/thumbnails/160171897/AD_4nXfq0n4ObsvaTHE22syOPNbdSjmjS=
+PK4nyVp4LYiHfEL-aVmuwnu4Gs2lWqneRKzc7DYcpcKHEDaYXVDp8oS_xPdcvtp1HKqlCWGFezA=
+lPeNRtf6ODIza2oSfc_m6WkUULdzPT8TFQ%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=
+=3D1&amp;modificationDate=3D1761895308218&amp;cacheVersion=3D1&amp;api=3Dv2=
+" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download/atta=
+chments/160171897/AD_4nXfq0n4ObsvaTHE22syOPNbdSjmjSPK4nyVp4LYiHfEL-aVmuwnu4=
+Gs2lWqneRKzc7DYcpcKHEDaYXVDp8oS_xPdcvtp1HKqlCWGFezAlPeNRtf6ODIza2oSfc_m6WkU=
+ULdzPT8TFQ%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&amp;modificationDat=
+e=3D1761895308218&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"153" da=
+ta-width=3D"579" data-unresolved-comment-count=3D"0" data-linked-resource-i=
+d=3D"160171949" data-linked-resource-version=3D"1" data-linked-resource-typ=
+e=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXfq0n4ObsvaTHE2=
+2syOPNbdSjmjSPK4nyVp4LYiHfEL-aVmuwnu4Gs2lWqneRKzc7DYcpcKHEDaYXVDp8oS_xPdcvt=
+p1HKqlCWGFezAlPeNRtf6ODIza2oSfc_m6WkUULdzPT8TFQ?key=3DJ1hmHCAsv3Ho2WVhjTQys=
+uWr" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-linke=
+d-resource-content-type=3D"image/png" data-linked-resource-container-id=3D"=
+160171897" data-linked-resource-container-version=3D"1" data-media-id=3D"6e=
+a097bb-4bde-4814-bc92-7847335d8a8c" data-media-type=3D"file"></span>
+<p></p>
+<h2 id=3D"HowtoScheduleTriggerWidgets-ConfigurationPage."><strong>Configura=
+tion Page.</strong></h2><span class=3D"confluence-embedded-file-wrapper ima=
+ge-center-wrapper confluence-embedded-manual-size"><img class=3D"confluence=
+-embedded-image image-center" width=3D"760" loading=3D"lazy" src=3D"https:/=
+/movingwallshub.atlassian.net/wiki/download/thumbnails/160171897/AD_4nXcmYt=
+KjSUuPxtaxzSLLF5gz98fTYsg0IOyXO9UsF2r4VVTSYk2s1rjb1ZgdrSbIZb5djAQYee8iKZy9O=
+PgdxsfDt0ujr6XcFbe55-nSU8R2-T-Q-ckR01tOqjCPC31rnYFBXOBGpw%3Fkey=3DJ1hmHCAsv=
+3Ho2WVhjTQysuWr?version=3D1&amp;modificationDate=3D1761895308218&amp;cacheV=
+ersion=3D1&amp;api=3Dv2" data-image-src=3D"https://movingwallshub.atlassian=
+.net/wiki/download/attachments/160171897/AD_4nXcmYtKjSUuPxtaxzSLLF5gz98fTYs=
+g0IOyXO9UsF2r4VVTSYk2s1rjb1ZgdrSbIZb5djAQYee8iKZy9OPgdxsfDt0ujr6XcFbe55-nSU=
+8R2-T-Q-ckR01tOqjCPC31rnYFBXOBGpw%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=
+=3D1&amp;modificationDate=3D1761895308218&amp;cacheVersion=3D1&amp;api=3Dv2=
+" data-height=3D"756" data-width=3D"1600" data-unresolved-comment-count=3D"=
+0" data-linked-resource-id=3D"160171946" data-linked-resource-version=3D"1"=
+ data-linked-resource-type=3D"attachment" data-linked-resource-default-alia=
+s=3D"AD_4nXcmYtKjSUuPxtaxzSLLF5gz98fTYsg0IOyXO9UsF2r4VVTSYk2s1rjb1ZgdrSbIZb=
+5djAQYee8iKZy9OPgdxsfDt0ujr6XcFbe55-nSU8R2-T-Q-ckR01tOqjCPC31rnYFBXOBGpw?ke=
+y=3DJ1hmHCAsv3Ho2WVhjTQysuWr" data-base-url=3D"https://movingwallshub.atlas=
+sian.net/wiki" data-linked-resource-content-type=3D"image/png" data-linked-=
+resource-container-id=3D"160171897" data-linked-resource-container-version=
+=3D"1" data-media-id=3D"e055e93f-c02c-43ce-b68f-9b465e0026ed" data-media-ty=
+pe=3D"file"></span>
+<p><strong>API Registration Link:&nbsp;</strong></p>
+<ul>
+<li>
+<p><em>Weather/ Temperature based Trigger API :&nbsp; </em><a class=3D"exte=
+rnal-link" data-card-appearance=3D"inline" href=3D"https://openweathermap.o=
+rg/api" rel=3D"nofollow">https://openweathermap.org/api</a></p></li>
+</ul>
+<p></p>
+<ol start=3D"5">
+<li>
+<p>Insert the API key that has been sent to the mail from their website to =
+the =E2=80=9CAPI Key=E2=80=9D field box</p></li>
+<li>
+<p>Select the screen=E2=80=99s location or any desired address.&nbsp;</p></=
+li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-left-wrapper con=
+fluence-embedded-manual-size"><img class=3D"confluence-embedded-image image=
+-left" width=3D"520" loading=3D"lazy" src=3D"https://movingwallshub.atlassi=
+an.net/wiki/download/thumbnails/160171897/AD_4nXdS1zDi1X2_hzpXK-MorjJFXkLoA=
+xmTlnGtTakX_6m9CkUg9MFmlpP8OvlopJw_IrRGdHhRMfHzHjLb96KkDRIeX3vdqXdbAa95NS4k=
+RGXuC4fGSVYw-uvB9ji5IyhCawI5WehZMA%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=
+=3D1&amp;modificationDate=3D1761895308217&amp;cacheVersion=3D1&amp;api=3Dv2=
+" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download/atta=
+chments/160171897/AD_4nXdS1zDi1X2_hzpXK-MorjJFXkLoAxmTlnGtTakX_6m9CkUg9MFml=
+pP8OvlopJw_IrRGdHhRMfHzHjLb96KkDRIeX3vdqXdbAa95NS4kRGXuC4fGSVYw-uvB9ji5IyhC=
+awI5WehZMA%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&amp;modificationDat=
+e=3D1761895308217&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"301" da=
+ta-width=3D"520" data-unresolved-comment-count=3D"0" data-linked-resource-i=
+d=3D"160171943" data-linked-resource-version=3D"1" data-linked-resource-typ=
+e=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXdS1zDi1X2_hzpX=
+K-MorjJFXkLoAxmTlnGtTakX_6m9CkUg9MFmlpP8OvlopJw_IrRGdHhRMfHzHjLb96KkDRIeX3v=
+dqXdbAa95NS4kRGXuC4fGSVYw-uvB9ji5IyhCawI5WehZMA?key=3DJ1hmHCAsv3Ho2WVhjTQys=
+uWr" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-linke=
+d-resource-content-type=3D"image/png" data-linked-resource-container-id=3D"=
+160171897" data-linked-resource-container-version=3D"1" data-media-id=3D"b9=
+4d20b0-f24f-4c5d-8440-de10dd8a6d2d" data-media-type=3D"file"></span>
+<ol start=3D"7">
+<li>
+<p>Select =E2=80=9CAdd parameter=E2=80=9D and select the preferred content =
+for the chosen widget type.&nbsp;One content needs to be toggled as <strong=
+>default</strong> as a base content that will play if no configured paramet=
+ers are met or no connection is available.</p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-left-wrapper con=
+fluence-embedded-manual-size"><img class=3D"confluence-embedded-image image=
+-left" width=3D"538" loading=3D"lazy" src=3D"https://movingwallshub.atlassi=
+an.net/wiki/download/thumbnails/160171897/AD_4nXcykz1HJ4E0dtfnC_jeZpJ5Hf9DU=
+RbgxSHmUL9E4wc5tdn3931XV5vniD6nlpdlbawPe3ygE1W1WQROzGzHzN6Xsf9CcdQwCUJ5rAYJ=
+5N9pCkjjECvLtbatVP-V2DstMtFejiWvCQ%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=
+=3D1&amp;modificationDate=3D1761895307817&amp;cacheVersion=3D1&amp;api=3Dv2=
+" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download/atta=
+chments/160171897/AD_4nXcykz1HJ4E0dtfnC_jeZpJ5Hf9DURbgxSHmUL9E4wc5tdn3931XV=
+5vniD6nlpdlbawPe3ygE1W1WQROzGzHzN6Xsf9CcdQwCUJ5rAYJ5N9pCkjjECvLtbatVP-V2Dst=
+MtFejiWvCQ%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&amp;modificationDat=
+e=3D1761895307817&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"863" da=
+ta-width=3D"1425" data-unresolved-comment-count=3D"0" data-linked-resource-=
+id=3D"160171940" data-linked-resource-version=3D"1" data-linked-resource-ty=
+pe=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXcykz1HJ4E0dtf=
+nC_jeZpJ5Hf9DURbgxSHmUL9E4wc5tdn3931XV5vniD6nlpdlbawPe3ygE1W1WQROzGzHzN6Xsf=
+9CcdQwCUJ5rAYJ5N9pCkjjECvLtbatVP-V2DstMtFejiWvCQ?key=3DJ1hmHCAsv3Ho2WVhjTQy=
+suWr" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-link=
+ed-resource-content-type=3D"image/png" data-linked-resource-container-id=3D=
+"160171897" data-linked-resource-container-version=3D"1" data-media-id=3D"1=
+8216e77-af35-45f3-a2fc-4ca243515983" data-media-type=3D"file"></span><span =
+class=3D"confluence-embedded-file-wrapper image-left-wrapper confluence-emb=
+edded-manual-size"><img class=3D"confluence-embedded-image image-left" widt=
+h=3D"643" loading=3D"lazy" src=3D"https://movingwallshub.atlassian.net/wiki=
+/download/thumbnails/160171897/AD_4nXdw6ExBRFaEf4tcJ9uahATcbxRGhY6mPIeiGjiV=
+0y3U4ZJlUjm_r7cpvwNwQCYrG_VvyUH972HcdUthFxHSbTk_oifdJWWXKqIZrL3zGc1Momqfs78=
+1wnk8keUSSWynGrZ3Wvx1rQ%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&amp;mo=
+dificationDate=3D1761895307817&amp;cacheVersion=3D1&amp;api=3Dv2" data-imag=
+e-src=3D"https://movingwallshub.atlassian.net/wiki/download/attachments/160=
+171897/AD_4nXdw6ExBRFaEf4tcJ9uahATcbxRGhY6mPIeiGjiV0y3U4ZJlUjm_r7cpvwNwQCYr=
+G_VvyUH972HcdUthFxHSbTk_oifdJWWXKqIZrL3zGc1Momqfs781wnk8keUSSWynGrZ3Wvx1rQ%=
+3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&amp;modificationDate=3D1761895=
+307817&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"296" data-width=3D=
+"643" data-unresolved-comment-count=3D"0" data-linked-resource-id=3D"160171=
+937" data-linked-resource-version=3D"1" data-linked-resource-type=3D"attach=
+ment" data-linked-resource-default-alias=3D"AD_4nXdw6ExBRFaEf4tcJ9uahATcbxR=
+GhY6mPIeiGjiV0y3U4ZJlUjm_r7cpvwNwQCYrG_VvyUH972HcdUthFxHSbTk_oifdJWWXKqIZrL=
+3zGc1Momqfs781wnk8keUSSWynGrZ3Wvx1rQ?key=3DJ1hmHCAsv3Ho2WVhjTQysuWr" data-b=
+ase-url=3D"https://movingwallshub.atlassian.net/wiki" data-linked-resource-=
+content-type=3D"image/png" data-linked-resource-container-id=3D"160171897" =
+data-linked-resource-container-version=3D"1" data-media-id=3D"ed8be7f1-64f2=
+-44ad-a2b7-f8dbcad58bb1" data-media-type=3D"file"></span>
+<p>8.&nbsp; Select the parameter(chosen weather, temperature)</p>
+<p>9.&nbsp; Once all has been configured then just click on =E2=80=9C<stron=
+g>Save</strong>=E2=80=9D the schedule to publish it to the playlist.</p>
+<p><em>If a widget was created from the playlist page then the user must cl=
+ick on the =E2=80=9Cpublish=E2=80=9D button to push it to the player</em></=
+p>
+<h2 id=3D"HowtoScheduleTriggerWidgets-SchedulingWeatherUpdateWidget"><stron=
+g>Scheduling Weather Update Widget</strong></h2>
+<p><strong>Weather Update Widget</strong> is a <strong>visual content eleme=
+nt</strong> that displays <strong>real-time weather information</strong> (e=
+.g., temperature, weather condition, location) on digital screens. It=E2=80=
+=99s typically placed on-screen alongside scheduled content to provide live=
+ updates to viewers.</p><span class=3D"confluence-embedded-file-wrapper ima=
+ge-center-wrapper confluence-embedded-manual-size"><img class=3D"confluence=
+-embedded-image image-center" width=3D"760" loading=3D"lazy" src=3D"https:/=
+/movingwallshub.atlassian.net/wiki/download/thumbnails/160171897/AD_4nXeeVX=
+hXAI7cZOX2EgZlMFimY1cT0XEqT-p_N0b5KKIr1dBaPlWnpuvJ3sYiUhTYKLo6KdqUWikYx_OZl=
+4UwtBmEEekb6QjdjdKYtruixXe4H3HhxBC7oWsYXWY9gIOse_vIi8lf%3Fkey=3DJ1hmHCAsv3H=
+o2WVhjTQysuWr?version=3D1&amp;modificationDate=3D1761895307816&amp;cacheVer=
+sion=3D1&amp;api=3Dv2" data-image-src=3D"https://movingwallshub.atlassian.n=
+et/wiki/download/attachments/160171897/AD_4nXeeVXhXAI7cZOX2EgZlMFimY1cT0XEq=
+T-p_N0b5KKIr1dBaPlWnpuvJ3sYiUhTYKLo6KdqUWikYx_OZl4UwtBmEEekb6QjdjdKYtruixXe=
+4H3HhxBC7oWsYXWY9gIOse_vIi8lf%3Fkey=3DJ1hmHCAsv3Ho2WVhjTQysuWr?version=3D1&=
+amp;modificationDate=3D1761895307816&amp;cacheVersion=3D1&amp;api=3Dv2" dat=
+a-height=3D"505" data-width=3D"1600" data-unresolved-comment-count=3D"0" da=
+ta-linked-resource-id=3D"160171934" data-linked-resource-version=3D"1" data=
+-linked-resource-type=3D"attachment" data-linked-resource-default-alias=3D"=
+AD_4nXeeVXhXAI7cZOX2EgZlMFimY1cT0XEqT-p_N0b5KKIr1dBaPlWnpuvJ3sYiUhTYKLo6Kdq=
+UWikYx_OZl4UwtBmEEekb6QjdjdKYtruixXe4H3HhxBC7oWsYXWY9gIOse_vIi8lf?key=3DJ1h=
+mHCAsv3Ho2WVhjTQysuWr" data-base-url=3D"https://movingwallshub.atlassian.ne=
+t/wiki" data-linked-resource-content-type=3D"image/png" data-linked-resourc=
+e-container-id=3D"160171897" data-linked-resource-container-version=3D"1" d=
+ata-media-id=3D"a6b09c14-4de8-44f2-b13e-d2f2d12ae1a2" data-media-type=3D"fi=
+le"></span>
+<p><strong>API Registration Link:&nbsp;</strong></p>
+<ul>
+<li>
+<p><em>Weather Update API : </em><a class=3D"external-link" data-card-appea=
+rance=3D"inline" href=3D"https://www.weatherapi.com/" rel=3D"nofollow">http=
+s://www.weatherapi.com/</a></p></li>
+</ul>
+<ol start=3D"1">
+<li>
+<p>Insert the API key received to the =E2=80=9Capi_key=E2=80=9D field box.<=
+/p></li>
+<li>
+<p>Set the frequency of API polling. (how frequent the user want the API ca=
+ll to get the latest update) *<em>Lesser frequencies will use more API requ=
+ests across the hours</em></p></li>
+<li>
+<p>Select the location of the screen or any desired address. The screen wil=
+l display the current information based on that selected location.</p></li>
+</ol>
+<hr>
+<p><strong>Common Issues.</strong></p>
+<ol start=3D"1">
+<li>
+<p><strong>Delayed API Update</strong>s =E2=80=93 Weather data may not refr=
+esh in real-time, causing outdated triggers.</p></li>
+<li>
+<p><strong>Incorrect Location Mapping</strong> =E2=80=93 API may not accura=
+tely detect the correct location, affecting targeted content.</p></li>
+<li>
+<p><strong>API Rate Limits</strong> =E2=80=93 Exceeding API request limits =
+can result in missing weather updates.</p></li>
+<li>
+<p><strong>Trigger Misconfiguration</strong> =E2=80=93 Incorrect parameter =
+setup may prevent content from displaying at the right conditions.</p></li>
+<li>
+<p><strong>Network Connectivity Issue</strong>s =E2=80=93 Poor internet con=
+nection can delay or block API responses.</p></li>
+<li>
+<p><strong>Cache Retention Problems</strong> =E2=80=93 Old weather data may=
+ persist due to caching, leading to incorrect content display.</p></li>
+<li>
+<p><strong>Unsupported Weather Conditions</strong> =E2=80=93 API may not in=
+clude specific weather conditions needed for triggering content.</p></li>
+<li>
+<p><strong>Time Zone Mismatch</strong> =E2=80=93 Weather triggers may activ=
+ate at the wrong time due to incorrect time zone settings.</p></li>
+</ol>
+    </div>
+</body>
+</html>
+------=_Part_60_1840220375.1780548435259--

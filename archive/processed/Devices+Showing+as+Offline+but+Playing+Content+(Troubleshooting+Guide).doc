@@ -1,0 +1,303 @@
+Date: Thu, 4 Jun 2026 04:51:47 +0000 (UTC)
+Message-ID: <1262846268.73.1780548707999@aa06537f179a>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_72_973088877.1780548707999"
+
+------=_Part_72_973088877.1780548707999
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Devices Showing as Offline but Playing Content (Troubleshooting =
+Guide)</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Devices Showing as Offline but Playing Content (Troubleshooting Gui=
+de)</h1>
+    <div class=3D"Section1">
+        <p>This issue involves Android-based CMS devices appearing <strong>=
+offline in the management platform</strong>, while continuing to <strong>pl=
+ay scheduled content</strong> normally on-screen. This discrepancy can lead=
+ to confusion in monitoring and support operations.</p>
+<p><strong>Known Symptoms:</strong></p>
+<ul>
+<li>
+<p>Device shows as offline in CMS</p></li>
+<li>
+<p>Content playback is uninterrupted</p></li>
+<li>
+<p>Last ping or heartbeat to CMS is outdated</p></li>
+</ul>
+<p><strong>Root Cause:</strong><br>
+Incorrect <strong>system time</strong> on the device can prevent successful=
+ communication with CMS servers. This breaks synchronization and causes the=
+ device to appear as offline.</p>
+<p><br>
+Ticket Example: Ticket ID: #12494<br>
+Subject: Prowtech: CMS: Need Latest whitelist APK version&nbsp;2.891 as num=
+ber of offline devices are increasing<br>
+URL: <a class=3D"external-link" href=3D"https://helpdesk.movingwalls.com/ag=
+ent/movingwallsholdingpteltd/all/tickets/details/723002000050215053" rel=3D=
+"nofollow">https://helpdesk.movingwalls.com/agent/movingwallsholdingpteltd/=
+all/tickets/details/723002000050215053</a><br></p>
+<h2 id=3D"DevicesShowingasOfflinebutPlayingContent(TroubleshootingGuide)-Re=
+solutionSteps">Resolution Steps</h2>
+<ol start=3D"1">
+<li>
+<p><strong>Validate Device Time Settings:</strong></p>
+<ul>
+<li>
+<p>Navigate to device settings &gt; Date &amp; Time</p></li>
+<li>
+<p>Enable "Set time automatically" or sync with NTP</p></li>
+</ul></li>
+<li>
+<p><strong>Manual Correction:</strong></p>
+<ul>
+<li>
+<p>Temporarily disable automatic time</p></li>
+<li>
+<p>Manually set the current date/time</p></li>
+<li>
+<p>Reboot device and monitor CMS status</p></li>
+</ul></li>
+<li>
+<p><strong>Remote Troubleshooting (if needed):</strong></p>
+<ul>
+<li>
+<p>Connect device to a local network with a PC</p></li>
+<li>
+<p>Use remote tools like <strong>AnyDesk or TeamViewer</strong></p></li>
+<li>
+<p>Collect Android logs via <strong>ADB</strong> if accessible</p></li>
+</ul></li>
+<li>
+<p><strong>Verify in CMS:</strong></p>
+<ul>
+<li>
+<p>Confirm that the device has resumed pinging CMS</p></li>
+<li>
+<p>Check that it appears online in the dashboard</p></li>
+</ul></li>
+</ol>
+    </div>
+</body>
+</html>
+------=_Part_72_973088877.1780548707999--

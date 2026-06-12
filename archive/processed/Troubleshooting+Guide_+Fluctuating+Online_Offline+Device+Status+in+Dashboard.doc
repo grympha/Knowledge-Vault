@@ -1,0 +1,362 @@
+Date: Thu, 4 Jun 2026 04:52:10 +0000 (UTC)
+Message-ID: <311800105.77.1780548730464@aa06537f179a>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_76_545831837.1780548730464"
+
+------=_Part_76_545831837.1780548730464
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Troubleshooting Guide: Fluctuating Online/Offline Device Status =
+in Dashboard</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Troubleshooting Guide: Fluctuating Online/Offline Device Status in =
+Dashboard</h1>
+    <div class=3D"Section1">
+        <p>Ticket ID: #<a class=3D"external-link" href=3D"https://helpdesk.=
+movingwalls.com/agent/movingwallsholdingpteltd/moving-walls-holding-pte-ltd=
+/tickets/details/723002000053781027" rel=3D"nofollow">13808</a><br>
+Subject: Pyxis : Fluctuating Online offline device status every time when w=
+e refresh the page</p>
+<h2 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-IssueSummary">Issue Summary</h2>
+<p>You may notice that the Online/Offline status of devices changes every t=
+ime you refresh the <strong>LMX Content dashboard</strong>. This inconsiste=
+ncy can raise doubts about the actual health of the device, even though it =
+may be working normally.</p>
+<hr>
+<h2 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-CommonCauses">Common Causes</h2>
+<h3 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-1.UnstableInternetConnection">1. <strong>Unstable Internet Connection<=
+/strong></h3>
+<ul>
+<li>
+<p>Devices connected via <strong>4G/5G dongles</strong>, low-signal Wi-Fi, =
+or unreliable networks may <strong>frequently disconnect and reconnect</str=
+ong>.</p></li>
+<li>
+<p>These brief outages can result in the device appearing <strong>Offline</=
+strong> intermittently on the dashboard.</p></li>
+</ul>
+<hr>
+<h3 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-2.HeartbeatDelays">2. <strong>Heartbeat Delays</strong></h3>
+<ul>
+<li>
+<p>Each player device sends a <strong>heartbeat ping every 10 seconds</stro=
+ng> to the CMS platform to report its online status.</p></li>
+<li>
+<p>If a device <strong>misses one or more pings</strong> (due to bandwidth =
+issues, high CPU usage, or system lag), it may temporarily appear <strong>O=
+ffline</strong> until the next successful ping.</p></li>
+<li>
+<p>Even if the device is running and content is playing, a <strong>delayed =
+or dropped heartbeat</strong> can trigger a false offline status.</p></li>
+</ul>
+<hr>
+<h3 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-3.LiveSyncLimitation">3. <strong>Live Sync Limitation</strong></h3>
+<ul>
+<li>
+<p>The dashboard fetches live status from multiple devices, but <strong>not=
+ all responses arrive at the same time</strong>.</p></li>
+<li>
+<p>During a manual refresh, the status reflects whichever responses have be=
+en received first=E2=80=94causing temporary mismatches between what=E2=80=
+=99s shown and the actual state.</p></li>
+</ul>
+<hr>
+<h3 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-4.Firewall/Proxy/ISPCaching">4. <strong>Firewall / Proxy / ISP Caching=
+</strong></h3>
+<ul>
+<li>
+<p>On some corporate networks, <strong>firewalls, proxies, or caching syste=
+ms</strong> can delay communication between the CMS and devices.</p></li>
+<li>
+<p>This affects the real-time heartbeat sync and may <strong>inaccurately d=
+isplay the status</strong>.</p></li>
+</ul>
+<hr>
+<h2 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-SuggestedTroubleshootingActions">Suggested Troubleshooting Actions</h2=
+>
+<h3 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-Step1:WaitandRefresh">Step 1: Wait and Refresh</h3>
+<ul>
+<li>
+<p>Wait <strong>5=E2=80=9310 minutes</strong>, then refresh the dashboard m=
+anually.</p></li>
+<li>
+<p>Devices with stable connections will <strong>revert to Online</strong> o=
+nce heartbeat pings resume properly.</p></li>
+</ul>
+<h3 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-Step2:InvestigateFrequentFluctuators">Step 2: Investigate Frequent Flu=
+ctuators</h3>
+<ul>
+<li>
+<p>Devices that repeatedly flip between Online and Offline should be checke=
+d for:</p>
+<ul>
+<li>
+<p>Weak signal strength (especially 4G/5G devices)</p></li>
+<li>
+<p>Background CPU/memory load</p></li>
+<li>
+<p>Local network/firewall restrictions</p></li>
+</ul></li>
+</ul>
+<hr>
+<h2 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-RecommendedPreventiveActions">Recommended Preventive Actions</h2>
+<ul>
+<li>
+<p>Deploy <strong>stable Wi-Fi or wired LAN</strong> connections for all cr=
+itical screens.</p></li>
+<li>
+<p>Use <strong>watchdog service</strong> on Windows to auto-restart player =
+if it stops.</p></li>
+<li>
+<p>Periodically check and update device firmware and LMX app to latest vers=
+ion.</p></li>
+<li>
+<p>Keep OS updates installed (especially for Windows-based players).</p></l=
+i>
+</ul>
+<hr>
+<h2 id=3D"TroubleshootingGuide:FluctuatingOnline/OfflineDeviceStatusinDashb=
+oard-AdditionalNotes">Additional Notes</h2>
+<ul>
+<li>
+<p>This issue is <strong>not always a platform bug</strong>, and is often r=
+elated to <strong>network reliability</strong> or <strong>device-side const=
+raints</strong>.</p></li>
+<li>
+<p>If multiple users report the same across networks, escalate to engineeri=
+ng for backend log correlation.</p></li>
+</ul>
+    </div>
+</body>
+</html>
+------=_Part_76_545831837.1780548730464--

@@ -1,0 +1,354 @@
+Date: Thu, 4 Jun 2026 04:52:02 +0000 (UTC)
+Message-ID: <2081332233.75.1780548722893@aa06537f179a>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_74_505313460.1780548722892"
+
+------=_Part_74_505313460.1780548722892
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Device Mapping Issue =E2=80=93 How to Remap Device to Correct Ne=
+twork &amp; Location</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Device Mapping Issue =E2=80=93 How to Remap Device to Correct Netwo=
+rk &amp; Location</h1>
+    <div class=3D"Section1">
+        <h2 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwo=
+rk&amp;Location-ProblemSummary">Problem Summary</h2>
+<p>A device was:</p>
+<ul>
+<li>
+<p>Mapped under the wrong <strong>network</strong> and/or <strong>location<=
+/strong></p></li>
+<li>
+<p>Displaying <strong>unscheduled or unintended content</strong></p></li>
+<li>
+<p>Monitored under incorrect groupings in the dashboard</p></li>
+</ul>
+<hr>
+<h2 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-RootCause">Root Cause</h2>
+<ul>
+<li>
+<p>Network or location was incorrectly selected during <strong>device creat=
+ion</strong></p></li>
+<li>
+<p>Placeholder names like =E2=80=9CTest Location=E2=80=9D or =E2=80=9CTest =
+Playlist=E2=80=9D were mistakenly used</p></li>
+<li>
+<p>Existing inactive or test networks confused with live ones</p></li>
+</ul>
+<hr>
+<h2 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-ResolutionSteps">Resolution Steps</h2>
+<h3 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-1.CreateaNewDeviceEntry">1. <strong>Create a New Device Entry</stro=
+ng></h3>
+<ul>
+<li>
+<p>Go to <strong>Device Manager</strong> on the LMX platform</p></li>
+<li>
+<p>Click <strong>=E2=80=9CCreate Device=E2=80=9D</strong></p></li>
+<li>
+<p>Under <strong>Network</strong>, select the correct value (e.g., <code>Sa=
+rit Centre</code>)</p></li>
+<li>
+<p>Then select the correct <strong>Location</strong> (e.g., <code>Sarit Cen=
+tre-TL</code>)</p></li>
+</ul>
+<hr>
+<h3 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-2.PairtheDevice">2. <strong>Pair the Device</strong></h3>
+<ul>
+<li>
+<p>Once created, pair the physical device with this new entry using:</p>
+<ul>
+<li>
+<p><strong>Device Code</strong>, or</p></li>
+<li>
+<p><strong>Pairing URL</strong> (as during initial setup)</p></li>
+</ul></li>
+</ul>
+<hr>
+<h3 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-3.(Optional)DeactivateorRenameOldDevice">3. <strong>(Optional) Deac=
+tivate or Rename Old Device</strong></h3>
+<ul>
+<li>
+<p>Deactivate the old entry (e.g., under wrong network like <code>Junction =
+Mall</code>) to avoid duplicate or confusion</p></li>
+</ul>
+<hr>
+<h3 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-4.UnpairorResettheAppontheDevice">4. <strong>Unpair or Reset the Ap=
+p on the Device</strong></h3>
+<h4 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-ForWindowsDevices:">For <strong>Windows Devices</strong>:</h4>
+<ul>
+<li>
+<p>While the <strong>LMX Content App</strong> is running:</p>
+<ul>
+<li>
+<p>Press <code>Ctrl + L</code> to log out the current device pairing</p></l=
+i>
+<li>
+<p>Enter the new verification code to re-pair with the correct entry</p></l=
+i>
+</ul></li>
+</ul>
+<h4 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-ForAndroidDevices:">For <strong>Android Devices</strong>:</h4>
+<ul>
+<li>
+<p>Go to <strong>Settings &gt; Apps &gt; Mac-media player</strong></p></li>
+<li>
+<p>Tap <strong>=E2=80=9CStorage=E2=80=9D</strong> and then select <strong>=
+=E2=80=9CClear Data=E2=80=9D</strong></p></li>
+<li>
+<p>Relaunch the LMX Content App and enter the new pairing code</p></li>
+</ul>
+<blockquote>
+<p>This ensures the app resets its current pairing and connects to the corr=
+ect network/location context.</p>
+</blockquote>
+<p><em>Alternatively, uninstall and reinstall the app if preferred</em></p>
+<hr>
+<h2 id=3D"DeviceMappingIssue=E2=80=93HowtoRemapDevicetoCorrectNetwork&amp;L=
+ocation-BestPractices">Best Practices</h2>
+<ul>
+<li>
+<p><strong>Avoid using =E2=80=9CTest=E2=80=9D labels</strong> for productio=
+n devices</p></li>
+<li>
+<p>Establish and maintain proper <strong>naming conventions</strong></p></l=
+i>
+<li>
+<p><strong>Double-check network and location selections</strong> during dev=
+ice creation</p></li>
+<li>
+<p>Periodically <strong>audit and clean</strong> unused device entries</p><=
+/li>
+</ul>
+    </div>
+</body>
+</html>
+------=_Part_74_505313460.1780548722892--

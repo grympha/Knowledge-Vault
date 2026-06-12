@@ -1,0 +1,502 @@
+Date: Thu, 4 Jun 2026 04:47:58 +0000 (UTC)
+Message-ID: <664230249.65.1780548478131@9539e3a5835b>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_64_901196616.1780548478131"
+
+------=_Part_64_901196616.1780548478131
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>ADB Over Wi-Fi for Unrooted Android TV (Termux Method)</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>ADB Over Wi-Fi for Unrooted Android TV (Termux Method)</h1>
+    <div class=3D"Section1">
+        <h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-Overview">=
+Overview</h2>
+<p>This guide explains how to connect to an unrooted Android TV over Wi-Fi =
+using Termux directly on the TV to perform the initial checks and connectio=
+n preparation before using a Windows PC.</p>
+<h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-Prerequisites">Pre=
+requisites</h2>
+<ul>
+<li>
+<p><strong>Android TV</strong> and <strong>PC</strong> on the <strong>same =
+Wi-Fi network</strong></p></li>
+<li>
+<p>Access to the <strong>TV remote</strong></p></li>
+<li>
+<p><strong>Termux</strong> installed on the TV</p></li>
+<li>
+<p><strong>Platform Tools</strong> installed on your PC (<a class=3D"extern=
+al-link" href=3D"https://developer.android.com/studio/releases/platform-too=
+ls" rel=3D"nofollow">Download here</a>)</p></li>
+<li>
+<p>TV firmware with <strong>ADB service running</strong> (pre-enabled by ma=
+nufacturer)</p></li>
+</ul>
+<h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-CheckADBStatusinTe=
+rmux">Check ADB Status in Termux</h2>
+<p>Open Termux on the TV and run:</p>
+<ol start=3D"1">
+<li>
+<p><strong>Check for root access:</strong></p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">su
+</pre>
+</div>
+</div>
+<ul>
+<li>
+<p>If you see <code>#</code> prompt =E2=86=92 root access is available.</p>=
+</li>
+<li>
+<p>If <code>su: not found</code> =E2=86=92 no root access.</p></li>
+</ul>
+<ol start=3D"2">
+<li>
+<p><strong>Check if ADB is listening on port 5555:</strong></p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">netstat=
+ -tnlp | grep 5555
+</pre>
+</div>
+</div>
+<ul>
+<li>
+<p>If you see <code>:::5555</code> =E2=86=92 listening on IPv6 only.</p></l=
+i>
+<li>
+<p>If you see <code>0.0.0.0:5555</code> =E2=86=92 listening on IPv4.</p></l=
+i>
+</ul>
+<ol start=3D"3">
+<li>
+<p><strong>Get the TV's IP address:</strong></p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">ip addr=
+ show wlan0
+</pre>
+</div>
+</div>
+<ul>
+<li>
+<p>Look for <code>inet</code> line, e.g., <code>192.168.0.216/24</code>.</p=
+></li>
+</ul>
+<ol start=3D"4">
+<li>
+<p><strong>Test network connectivity to your PC or router:</strong></p></li=
+>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">ping -c=
+ 4 192.168.0.1
+</pre>
+</div>
+</div>
+<p>(Replace <code>192.168.0.1</code> with your router=E2=80=99s IP if diffe=
+rent.)</p>
+<h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-ConnectfromPC">Con=
+nect from PC</h2>
+<ol start=3D"1">
+<li>
+<p>On your PC, open <strong>Command Prompt</strong> and navigate to the pla=
+tform-tools folder:</p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">cd "C:\=
+Users\&lt;YourName&gt;\Downloads\platform-tools-latest-windows\platform-too=
+ls"
+</pre>
+</div>
+</div>
+<ol start=3D"2">
+<li>
+<p>Test network reachability:</p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">ping 19=
+2.168.0.216
+</pre>
+</div>
+</div>
+<p>(Replace with the IP found in Termux.)</p>
+<ol start=3D"3">
+<li>
+<p>Connect via ADB:</p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">adb con=
+nect 192.168.0.216:5555
+</pre>
+</div>
+</div>
+<p><strong>Expected outputs:</strong></p>
+<ul>
+<li>
+<p><code>connected to 192.168.0.216:5555</code> =E2=86=92 success</p></li>
+<li>
+<p><code>already connected to 192.168.0.216:5555</code> =E2=86=92 already c=
+onnected</p></li>
+<li>
+<p>If <code>connection refused</code> =E2=86=92 reboot TV and recheck ADB s=
+tatus in Termux.</p></li>
+</ul>
+<ol start=3D"4">
+<li>
+<p>Check authorization:</p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">adb dev=
+ices
+</pre>
+</div>
+</div>
+<ul>
+<li>
+<p><code>device</code> =E2=86=92 authorized and ready</p></li>
+<li>
+<p><code>unauthorized</code> =E2=86=92 approve the prompt on TV (tick <stro=
+ng>Always allow</strong>)</p></li>
+</ul>
+<h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-TestADBControl">Te=
+st ADB Control</h2>
+<p>Open a remote shell:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">adb she=
+ll
+</pre>
+</div>
+</div>
+<p>Expected prompt:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">shell@&=
+lt;device&gt;:/ $
+</pre>
+</div>
+</div>
+<p>Type <code>exit</code> to close.</p>
+<p>Test commands:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">adb she=
+ll pm list packages
+adb shell screencap -p /sdcard/screen.png
+adb pull /sdcard/screen.png
+</pre>
+</div>
+</div>
+<h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-Optional:MirrorTVS=
+creen">Optional: Mirror TV Screen</h2>
+<ol start=3D"1">
+<li>
+<p>Download <strong>scrcpy</strong> (<a class=3D"external-link" href=3D"htt=
+ps://github.com/Genymobile/scrcpy/releases" rel=3D"nofollow">GitHub link</a=
+>)</p></li>
+<li>
+<p>Run:</p></li>
+</ol>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">scrcpy
+</pre>
+</div>
+</div>
+<p>The TV screen will display in a window on your PC.</p>
+<h2 id=3D"ADBOverWi-FiforUnrootedAndroidTV(TermuxMethod)-Troubleshooting">T=
+roubleshooting</h2>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"0f=
+4db534-6627-4649-bdb0-ca10c399b6bc" class=3D"confluenceTable">
+<tbody>
+<tr>
+<th class=3D"confluenceTh">
+<p>Issue</p></th>
+<th class=3D"confluenceTh">
+<p>Cause</p></th>
+<th class=3D"confluenceTh">
+<p>Fix</p></th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><code>unauthorized</code></p></td>
+<td class=3D"confluenceTd">
+<p>Debugging prompt not approved</p></td>
+<td class=3D"confluenceTd">
+<p>Revoke authorizations, reconnect</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><code>connection refused</code></p></td>
+<td class=3D"confluenceTd">
+<p>ADB daemon not active</p></td>
+<td class=3D"confluenceTd">
+<p>Reboot TV and retry Termux check</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><code>offline</code></p></td>
+<td class=3D"confluenceTd">
+<p>Temporary state</p></td>
+<td class=3D"confluenceTd">
+<p>Disconnect/reconnect</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>IP changes</p></td>
+<td class=3D"confluenceTd">
+<p>DHCP assigned a new address</p></td>
+<td class=3D"confluenceTd">
+<p>Set static IP in TV network settings</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+    </div>
+</body>
+</html>
+------=_Part_64_901196616.1780548478131--

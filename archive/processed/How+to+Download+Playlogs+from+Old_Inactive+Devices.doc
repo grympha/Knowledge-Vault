@@ -1,0 +1,338 @@
+Date: Thu, 4 Jun 2026 04:49:54 +0000 (UTC)
+Message-ID: <1417773842.79.1780548594337@1a74aea26354>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_78_1848081374.1780548594336"
+
+------=_Part_78_1848081374.1780548594336
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>How to Download Playlogs from Old/Inactive Devices</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>How to Download Playlogs from Old/Inactive Devices</h1>
+    <div class=3D"Section1">
+        <ol start=3D"1">
+<li>
+<p>Log in to the CMS platform.</p></li>
+<li>
+<p>Go to the <strong>Device Manager</strong> tab.</p></li>
+<li>
+<p>Select the old/inactive devices.</p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-center-wrapper c=
+onfluence-embedded-manual-size"><img class=3D"confluence-embedded-image ima=
+ge-center" width=3D"700" loading=3D"lazy" src=3D"https://movingwallshub.atl=
+assian.net/wiki/download/thumbnails/160172620/AD_4nXdfmFAO3VJ6RY8q3c7bm514V=
+nSoMctA6ZnfsQgvD4XoVpAWEu2BPeDARxgTOpiIp7RdpAMj64pnfnP5ZZqFlyirrGzbub6uTvIf=
+oTWPgSqJmhr0B2a4vygysLQA9dql790lqUVhAg%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?ver=
+sion=3D1&amp;modificationDate=3D1761895320335&amp;cacheVersion=3D1&amp;api=
+=3Dv2" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download=
+/attachments/160172620/AD_4nXdfmFAO3VJ6RY8q3c7bm514VnSoMctA6ZnfsQgvD4XoVpAW=
+Eu2BPeDARxgTOpiIp7RdpAMj64pnfnP5ZZqFlyirrGzbub6uTvIfoTWPgSqJmhr0B2a4vygysLQ=
+A9dql790lqUVhAg%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?version=3D1&amp;modificati=
+onDate=3D1761895320335&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"23=
+9" data-width=3D"1600" data-unresolved-comment-count=3D"0" data-linked-reso=
+urce-id=3D"160172641" data-linked-resource-version=3D"1" data-linked-resour=
+ce-type=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXdfmFAO3V=
+J6RY8q3c7bm514VnSoMctA6ZnfsQgvD4XoVpAWEu2BPeDARxgTOpiIp7RdpAMj64pnfnP5ZZqFl=
+yirrGzbub6uTvIfoTWPgSqJmhr0B2a4vygysLQA9dql790lqUVhAg?key=3DTB9VqBM3kb6_7g9=
+IP-C_V-CY" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data=
+-linked-resource-content-type=3D"image/png" data-linked-resource-container-=
+id=3D"160172620" data-linked-resource-container-version=3D"1" data-media-id=
+=3D"17d25f84-4bd8-470e-9c55-b6f60ee34caa" data-media-type=3D"file"></span>
+<ol start=3D"4">
+<li>
+<p>Navigate to the <strong>Playlogs</strong> section.</p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-center-wrapper c=
+onfluence-embedded-manual-size"><img class=3D"confluence-embedded-image ima=
+ge-center" width=3D"150" loading=3D"lazy" src=3D"https://movingwallshub.atl=
+assian.net/wiki/download/thumbnails/160172620/AD_4nXe3OzHti3YaGa2kGP-8mhjNt=
+JXpmLsc-Hxrsxaeeri3CvW8aM8HaHJalGBK3YmixKrWpIjsNkl1fFVSQzctWqkdrnR441zexKny=
+RXsLqPxxOeArEjskUo5mHJCTTZJvMiP4-TNGVQ%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?ver=
+sion=3D1&amp;modificationDate=3D1761895319903&amp;cacheVersion=3D1&amp;api=
+=3Dv2" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download=
+/attachments/160172620/AD_4nXe3OzHti3YaGa2kGP-8mhjNtJXpmLsc-Hxrsxaeeri3CvW8=
+aM8HaHJalGBK3YmixKrWpIjsNkl1fFVSQzctWqkdrnR441zexKnyRXsLqPxxOeArEjskUo5mHJC=
+TTZJvMiP4-TNGVQ%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?version=3D1&amp;modificati=
+onDate=3D1761895319903&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"22=
+9" data-width=3D"155" data-unresolved-comment-count=3D"0" data-linked-resou=
+rce-id=3D"160172638" data-linked-resource-version=3D"1" data-linked-resourc=
+e-type=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXe3OzHti3Y=
+aGa2kGP-8mhjNtJXpmLsc-Hxrsxaeeri3CvW8aM8HaHJalGBK3YmixKrWpIjsNkl1fFVSQzctWq=
+kdrnR441zexKnyRXsLqPxxOeArEjskUo5mHJCTTZJvMiP4-TNGVQ?key=3DTB9VqBM3kb6_7g9I=
+P-C_V-CY" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-=
+linked-resource-content-type=3D"image/png" data-linked-resource-container-i=
+d=3D"160172620" data-linked-resource-container-version=3D"1" data-media-id=
+=3D"83bda8bd-85dc-455c-a76d-f3a7c42a8974" data-media-type=3D"file"></span>
+<ol start=3D"5">
+<li>
+<p>Select the <strong>Start Date</strong> and <strong>End Date</strong>, th=
+en click <strong>"Get Play Log"</strong><br><em>(Make sure the selected dat=
+es fall within the period when the devices were active.)</em></p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-center-wrapper c=
+onfluence-embedded-manual-size"><img class=3D"confluence-embedded-image ima=
+ge-center" width=3D"400" loading=3D"lazy" src=3D"https://movingwallshub.atl=
+assian.net/wiki/download/thumbnails/160172620/AD_4nXeAOPGX0tP7qSbvdtTs5zy-5=
+Z4cHuvfzAG8MvPZT-i1myk3KobOcs4zlmh885AlXJr6u8W0pNocu2WoZm8nTs60zxK6JfZakwO2=
+9Oaaobn1FEo9AYdsC5Utq9lLbA2ZXy32E8Dx3g%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?ver=
+sion=3D1&amp;modificationDate=3D1761895319903&amp;cacheVersion=3D1&amp;api=
+=3Dv2" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download=
+/attachments/160172620/AD_4nXeAOPGX0tP7qSbvdtTs5zy-5Z4cHuvfzAG8MvPZT-i1myk3=
+KobOcs4zlmh885AlXJr6u8W0pNocu2WoZm8nTs60zxK6JfZakwO29Oaaobn1FEo9AYdsC5Utq9l=
+LbA2ZXy32E8Dx3g%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?version=3D1&amp;modificati=
+onDate=3D1761895319903&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"25=
+5" data-width=3D"511" data-unresolved-comment-count=3D"0" data-linked-resou=
+rce-id=3D"160172635" data-linked-resource-version=3D"1" data-linked-resourc=
+e-type=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXeAOPGX0tP=
+7qSbvdtTs5zy-5Z4cHuvfzAG8MvPZT-i1myk3KobOcs4zlmh885AlXJr6u8W0pNocu2WoZm8nTs=
+60zxK6JfZakwO29Oaaobn1FEo9AYdsC5Utq9lLbA2ZXy32E8Dx3g?key=3DTB9VqBM3kb6_7g9I=
+P-C_V-CY" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-=
+linked-resource-content-type=3D"image/png" data-linked-resource-container-i=
+d=3D"160172620" data-linked-resource-container-version=3D"1" data-media-id=
+=3D"42d8c48d-b481-4081-a7b7-16618cbc145e" data-media-type=3D"file"></span>
+<ol start=3D"6">
+<li>
+<p>Once the playlogs are loaded, you can download the file.</p></li>
+</ol><span class=3D"confluence-embedded-file-wrapper image-center-wrapper c=
+onfluence-embedded-manual-size"><img class=3D"confluence-embedded-image ima=
+ge-center" width=3D"800" loading=3D"lazy" src=3D"https://movingwallshub.atl=
+assian.net/wiki/download/thumbnails/160172620/AD_4nXfcfNHj2-i0BHPUMJVioT8W_=
+wwGTJhoyepx-KDo8M5gB7gnF4mlsE_fAcfNqQMnmtWXIVUt0goWBOlS0fldSxAFk0g6k6bladtd=
+E5r7Wihw52YWZL3KMrcJXF1Ur4ghB7uT99wzTg%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?ver=
+sion=3D1&amp;modificationDate=3D1761895319902&amp;cacheVersion=3D1&amp;api=
+=3Dv2" data-image-src=3D"https://movingwallshub.atlassian.net/wiki/download=
+/attachments/160172620/AD_4nXfcfNHj2-i0BHPUMJVioT8W_wwGTJhoyepx-KDo8M5gB7gn=
+F4mlsE_fAcfNqQMnmtWXIVUt0goWBOlS0fldSxAFk0g6k6bladtdE5r7Wihw52YWZL3KMrcJXF1=
+Ur4ghB7uT99wzTg%3Fkey=3DTB9VqBM3kb6_7g9IP-C_V-CY?version=3D1&amp;modificati=
+onDate=3D1761895319902&amp;cacheVersion=3D1&amp;api=3Dv2" data-height=3D"65=
+" data-width=3D"1600" data-unresolved-comment-count=3D"0" data-linked-resou=
+rce-id=3D"160172632" data-linked-resource-version=3D"1" data-linked-resourc=
+e-type=3D"attachment" data-linked-resource-default-alias=3D"AD_4nXfcfNHj2-i=
+0BHPUMJVioT8W_wwGTJhoyepx-KDo8M5gB7gnF4mlsE_fAcfNqQMnmtWXIVUt0goWBOlS0fldSx=
+AFk0g6k6bladtdE5r7Wihw52YWZL3KMrcJXF1Ur4ghB7uT99wzTg?key=3DTB9VqBM3kb6_7g9I=
+P-C_V-CY" data-base-url=3D"https://movingwallshub.atlassian.net/wiki" data-=
+linked-resource-content-type=3D"image/png" data-linked-resource-container-i=
+d=3D"160172620" data-linked-resource-container-version=3D"1" data-media-id=
+=3D"62f7e40d-0424-41ff-894d-22fb32721734" data-media-type=3D"file"></span>
+    </div>
+</body>
+</html>
+------=_Part_78_1848081374.1780548594336--

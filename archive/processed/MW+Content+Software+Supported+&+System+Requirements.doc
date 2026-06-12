@@ -1,0 +1,587 @@
+Date: Thu, 4 Jun 2026 04:24:20 +0000 (UTC)
+Message-ID: <1164029746.73.1780547060212@1a74aea26354>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_72_115815636.1780547060211"
+
+------=_Part_72_115815636.1780547060211
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>MW Content Software Supported &amp; System Requirements</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>MW Content Software Supported &amp; System Requirements</h1>
+    <div class=3D"Section1">
+        <h2 local-id=3D"105e9ace8e1b" id=3D"MWContentSoftwareSupported&amp;=
+SystemRequirements-SupportedOperatingSystems&amp;Hardware"><strong>Supporte=
+d Operating Systems &amp; Hardware</strong></h2>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"c8=
+d00eb9-232e-4691-b4bf-bcbbe84420de" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"9a96780c961c">
+<th data-local-id=3D"52d7372461dc" class=3D"confluenceTh">
+<p local-id=3D"ae2e49f10f33"><strong>Platform</strong></p></th>
+<th data-local-id=3D"2659872c1e5d" class=3D"confluenceTh">
+<p local-id=3D"20cf2e250ad1"><strong>OS Version</strong></p></th>
+<th data-local-id=3D"fb3edb4c3b3e" class=3D"confluenceTh">
+<p local-id=3D"4f05f5e38fde"><strong>Processor Type</strong></p></th>
+<th data-local-id=3D"5019e7d445e9" class=3D"confluenceTh">
+<p local-id=3D"b0a9a6af9269"><strong>System Type</strong></p></th>
+<th data-local-id=3D"c53ae9c443a3" class=3D"confluenceTh">
+<p local-id=3D"d130d11a8fdb"><strong>RAM / Graphics Requirements</strong></=
+p></th>
+</tr>
+<tr data-local-id=3D"98f37f9327d5">
+<td data-local-id=3D"a1f63ba0afe9" class=3D"confluenceTd">
+<p local-id=3D"e3ab8a0325c6"><strong>Windows</strong></p></td>
+<td data-local-id=3D"bb341b2ae5c9" class=3D"confluenceTd">
+<p local-id=3D"059d3ec67993">Windows 10 and 11</p></td>
+<td data-local-id=3D"2165ef6b0fc5" class=3D"confluenceTd">
+<p local-id=3D"dc7e3815daba">Intel Core i5, i7 (recommended)</p>
+<p local-id=3D"2dda7a5f4c45">Intel Pentium II, III</p>
+<p local-id=3D"743eb72627fe">AMD Processor</p></td>
+<td data-local-id=3D"a7f8982755e6" class=3D"confluenceTd">
+<p local-id=3D"23ecc1880d0f">64-bit (recommended)</p>
+<p local-id=3D"47807c262c5e">32-bit</p></td>
+<td data-local-id=3D"46d83fb9f15a" class=3D"confluenceTd">
+<p local-id=3D"5a2c8f119b33">8 GB RAM and above (recommended)</p>
+<p local-id=3D"72add904b831">4 GB RAM (minimum)</p>
+<p local-id=3D"5ac41ef9cf4b">1 GB Graphics Card and above</p></td>
+</tr>
+<tr data-local-id=3D"7c971a49e1a9">
+<td data-local-id=3D"22d9332b41f8" class=3D"confluenceTd">
+<p local-id=3D"c1c3ba77c0a6"><strong>Linux</strong></p></td>
+<td data-local-id=3D"c919e0984165" class=3D"confluenceTd">
+<p local-id=3D"2cf7b5672382">Ubuntu 18.04 LTS and above</p></td>
+<td data-local-id=3D"326343d56aef" class=3D"confluenceTd">
+<p local-id=3D"2f00a962eaf5">Intel Core i5, i7 (recommended)</p>
+<p local-id=3D"c0999d830895">Intel Pentium II, III</p></td>
+<td data-local-id=3D"3126ad2881e4" class=3D"confluenceTd">
+<p local-id=3D"2c95dcb7758f">64-bit (recommended)</p>
+<p local-id=3D"845c5751115c">32-bit</p></td>
+<td data-local-id=3D"49cecb79aa48" class=3D"confluenceTd">
+<p local-id=3D"0fad2166b07d">8 GB RAM and above (recommended)</p>
+<p local-id=3D"db5dca4a2075">4 GB RAM (minimum)</p>
+<p local-id=3D"6ecf35cf95a0">1 GB Graphics Card and above</p></td>
+</tr>
+<tr data-local-id=3D"191c61ec390b">
+<td data-local-id=3D"8f8534add577" class=3D"confluenceTd">
+<p local-id=3D"b7cb3aac2779"><strong>Android</strong></p></td>
+<td data-local-id=3D"a99d7186590b" class=3D"confluenceTd">
+<p local-id=3D"ff3717d612da">Android 11 and above</p></td>
+<td data-local-id=3D"be25143ad964" class=3D"confluenceTd">
+<p local-id=3D"b7a38574b593">Rockchip RK3328 Cortex A53, Quad Core</p>
+<p local-id=3D"2ba3b0c438ca">Amlogic S905 Cortex A53, Quad Core</p></td>
+<td data-local-id=3D"a2739d444fcd" class=3D"confluenceTd">
+<p local-id=3D"554fcd74d621">64-bit (recommended)</p></td>
+<td data-local-id=3D"43deceb5f21b" class=3D"confluenceTd">
+<p local-id=3D"eec0936bd0bc">8 GB RAM / 128 GB ROM (recommended)</p>
+<p local-id=3D"157fddd4cc4c">4 GB RAM / 64 GB ROM (minimum)</p></td>
+</tr>
+<tr data-local-id=3D"2e92afe748f1">
+<td data-local-id=3D"d21333c05c90" class=3D"confluenceTd">
+<p local-id=3D"59b7e5dbaeb0"><strong>LG Web OS</strong><br><em>* Limited Fe=
+ature Support</em></p></td>
+<td data-local-id=3D"ec91be0b67b3" class=3D"confluenceTd">
+<p local-id=3D"f7039e4f5e89">LG Web OS Signage 4.0.1</p></td>
+<td data-local-id=3D"2ce33194cc87" class=3D"confluenceTd">
+<p local-id=3D"706e561573ac">=CE=B15 Gen5 AI / ARM Cortex-A53, Quad-Core 1.=
+0 GHz</p></td>
+<td data-local-id=3D"acd58e15dde1" class=3D"confluenceTd">
+<p local-id=3D"d62bfb9afdb7">64-bit (recommended)</p></td>
+<td data-local-id=3D"aeaea19ad1be" class=3D"confluenceTd">
+<p local-id=3D"6be0d33e49e0">4 GB RAM / 16 GB ROM</p>
+<p local-id=3D"044a4d0209ad">2 GB RAM / 8 GB ROM</p></td>
+</tr>
+<tr data-local-id=3D"3eaddad583ed">
+<td data-local-id=3D"88fa9507be25" class=3D"confluenceTd">
+<p local-id=3D"ccf21a4550c2"><strong>BrightSign</strong></p></td>
+<td data-local-id=3D"e94861118201" class=3D"confluenceTd">
+<p local-id=3D"5c3c15bcfd1f">BrightSign HS123, XT1143, HD224</p></td>
+<td data-local-id=3D"d0f7f48e19b1" class=3D"confluenceTd">
+<p local-id=3D"d8d8070b1e93">ARM Cortex-A15, Quad-Core 1.0 and 2.0 GHz</p><=
+/td>
+<td data-local-id=3D"bf8b20d29c52" class=3D"confluenceTd">
+<p local-id=3D"bbe0062b09e7">64-bit (recommended)</p></td>
+<td data-local-id=3D"8bff56bc0dc6" class=3D"confluenceTd">
+<p local-id=3D"2758f373dcf2">4 GB RAM / 16 GB ROM</p>
+<p local-id=3D"517b382c8b71">2 GB RAM / 8 GB ROM</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"d7153bf4fdff"><em>** We no longer support windows 7. Last su=
+pported version is 1.0.29.29_SR.</em></p>
+<hr local-id=3D"8338e3d2f461">
+<h2 local-id=3D"0ef21205ae15" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-MWContentSoftwareSupportedMediaFormats"><strong>MW Content Softw=
+are Supported Media Formats</strong></h2>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"5f=
+ddd880-d4dd-48bd-9d0d-e3dd69ed7e2c" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"84c8e65f0a72">
+<th data-local-id=3D"6e8f5ce97c9c" class=3D"confluenceTh">
+<p local-id=3D"59927b1dc898">Platform</p></th>
+<th data-local-id=3D"f14257c87e06" class=3D"confluenceTh">
+<p local-id=3D"e2127542fa3a">OS Version</p></th>
+<th data-local-id=3D"583cf0fa6416" class=3D"confluenceTh">
+<p local-id=3D"3f472ac899ca">Supported Image Formats</p></th>
+<th data-local-id=3D"5a45a10069f4" class=3D"confluenceTh">
+<p local-id=3D"cd2b2e45272b">Supported Video Formats</p></th>
+</tr>
+<tr data-local-id=3D"9be3ed786f79">
+<td data-local-id=3D"f34505714abb" class=3D"confluenceTd">
+<p local-id=3D"bec15eec9fa0"><strong>Windows</strong></p></td>
+<td data-local-id=3D"57e85066bb40" class=3D"confluenceTd">
+<p local-id=3D"a51b438c0d9e">Windows 10 and 11</p></td>
+<td data-local-id=3D"77b76132ebc6" class=3D"confluenceTd">
+<p local-id=3D"35da52b22751">PNG, JPG, JPEG</p></td>
+<td data-local-id=3D"f8adae3d6dbf" class=3D"confluenceTd">
+<p local-id=3D"5f82fb652c61">MP4, MOV, WEBM, WMV</p></td>
+</tr>
+<tr data-local-id=3D"366a6f7368d4">
+<td data-local-id=3D"ad9c6cd0ca57" class=3D"confluenceTd">
+<p local-id=3D"6fbf5e07aefb"><strong>Linux</strong></p></td>
+<td data-local-id=3D"6a5148b8c10a" class=3D"confluenceTd">
+<p local-id=3D"4cf2eb6d81e4">Ubuntu 18.04 LTS and above</p></td>
+<td data-local-id=3D"68d0e21e4e19" class=3D"confluenceTd">
+<p local-id=3D"781f9f69942c">PNG, JPG, JPEG</p></td>
+<td data-local-id=3D"e26d7ed27eda" class=3D"confluenceTd">
+<p local-id=3D"e4f82ddfdf4b">MP4, MOV, WEBM</p></td>
+</tr>
+<tr data-local-id=3D"70b40a3894b7">
+<td data-local-id=3D"5e336ffc75f3" class=3D"confluenceTd">
+<p local-id=3D"bcb2bec10e62"><strong>Android</strong></p></td>
+<td data-local-id=3D"1b97fa524971" class=3D"confluenceTd">
+<p local-id=3D"70ffdaadc450">Android 11 and above</p></td>
+<td data-local-id=3D"4c43b44671ac" class=3D"confluenceTd">
+<p local-id=3D"6920db5082d8">PNG, JPG, JPEG</p></td>
+<td data-local-id=3D"9341d3b29402" class=3D"confluenceTd">
+<p local-id=3D"4c5a16eaad0b">MP4, MKV</p></td>
+</tr>
+<tr data-local-id=3D"ed23bcf94d83">
+<td data-local-id=3D"8cac941dfc70" class=3D"confluenceTd">
+<p local-id=3D"165ff273902f"><strong>LG WebOS</strong></p></td>
+<td data-local-id=3D"f61070eb829a" class=3D"confluenceTd">
+<p local-id=3D"83735a2a9777">LG WebOS Signage 4.0.1</p></td>
+<td data-local-id=3D"2be880e311bf" class=3D"confluenceTd">
+<p local-id=3D"3b9a7693d7d0">PNG, JPG, JPEG</p></td>
+<td data-local-id=3D"cc6cb852f974" class=3D"confluenceTd">
+<p local-id=3D"9fbf56619fb1">MP4</p></td>
+</tr>
+<tr data-local-id=3D"0a40de74abf4">
+<td data-local-id=3D"40610fab44f3" class=3D"confluenceTd">
+<p local-id=3D"e15613052345"><strong>BrightSign</strong></p></td>
+<td data-local-id=3D"19f278864978" class=3D"confluenceTd">
+<p local-id=3D"e1530459c35b">BrightSign HS123 OS v6.2</p></td>
+<td data-local-id=3D"802c1184b374" class=3D"confluenceTd">
+<p local-id=3D"21bb19f7fa65">PNG, JPG, JPEG</p></td>
+<td data-local-id=3D"39d1c98739f8" class=3D"confluenceTd">
+<p local-id=3D"2bb03748b579">MP4</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"8af1f5e40faf">
+<h2 local-id=3D"c83b5cd8f0de" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-MWContentWebSoftwareSupportedBrowsers"><strong>MW Content Web So=
+ftware Supported Browsers</strong></h2>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"46=
+30c81c-a948-4740-9c9a-13790278040e" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"8e1e9e1c5bd6">
+<th data-local-id=3D"c55bd8e52b98" class=3D"confluenceTh">
+<p local-id=3D"070be1730db3">Web Browser</p></th>
+<th data-local-id=3D"91d95d3d5296" class=3D"confluenceTh">
+<p local-id=3D"dda9b499ae93">Supported Version</p></th>
+</tr>
+<tr data-local-id=3D"04f1fe0ad33f">
+<td data-local-id=3D"586670e1ed8e" class=3D"confluenceTd">
+<p local-id=3D"5d5d8f0ac6f2">Google Chrome</p></td>
+<td data-local-id=3D"1f3f6397072e" class=3D"confluenceTd">
+<p local-id=3D"57a66b373969">Version 104</p></td>
+</tr>
+<tr data-local-id=3D"65ff54c50746">
+<td data-local-id=3D"3a55b7314979" class=3D"confluenceTd">
+<p local-id=3D"745f27e1f9d9">Mozilla Firefox</p></td>
+<td data-local-id=3D"a853a63d0913" class=3D"confluenceTd">
+<p local-id=3D"6d16be68e5f2">Version 104</p></td>
+</tr>
+<tr data-local-id=3D"c9d600f1bbfa">
+<td data-local-id=3D"c09eea458374" class=3D"confluenceTd">
+<p local-id=3D"48c4e05fea57">Apple Safari</p></td>
+<td data-local-id=3D"573ff81f23c6" class=3D"confluenceTd">
+<p local-id=3D"7ccc40be850a">Version 5.1.7</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"d12b24f61d0f">
+<h2 local-id=3D"41f765542c63" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-MWContentSupportedFileTypes"><strong>MW Content Supported File T=
+ypes</strong></h2>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"5f=
+7f003b-a75a-4215-b0c5-d0b6e30b7dee" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"7dd2e062e222">
+<th data-local-id=3D"6dad53b6d864" class=3D"confluenceTh">
+<p local-id=3D"c6c2dea122be">File Type</p></th>
+<th data-local-id=3D"1f3ae4e86fe6" class=3D"confluenceTh">
+<p local-id=3D"6be3b6bc7c18">Format</p></th>
+</tr>
+<tr data-local-id=3D"65165abcb3bf">
+<td data-local-id=3D"a1abb0aedacf" class=3D"confluenceTd">
+<p local-id=3D"b6274be45b49"><strong>Image</strong></p></td>
+<td data-local-id=3D"d84b7cbcdd85" class=3D"confluenceTd">
+<p local-id=3D"459de676e02d">PNG, JPEG, GIF</p></td>
+</tr>
+<tr data-local-id=3D"9b99c41fd1cf">
+<td data-local-id=3D"329b6e3d69e1" class=3D"confluenceTd">
+<p local-id=3D"9a86cc99dd12"><strong>Video</strong></p></td>
+<td data-local-id=3D"5e82ffa1a4a4" class=3D"confluenceTd">
+<p local-id=3D"5bf40dfc3952">MP4</p></td>
+</tr>
+<tr data-local-id=3D"02d37d09f607">
+<td data-local-id=3D"f22cee77790b" class=3D"confluenceTd">
+<p local-id=3D"4a5de4d3c923"><strong>HTML &amp; Zip</strong></p></td>
+<td data-local-id=3D"9e1a3ca8296a" class=3D"confluenceTd">
+<p local-id=3D"82e1c347da9c">HTML5</p></td>
+</tr>
+<tr data-local-id=3D"d52ee8552043">
+<td data-local-id=3D"18b24a305dac" class=3D"confluenceTd">
+<p local-id=3D"d84a0fb1533f"><strong>Audio</strong></p></td>
+<td data-local-id=3D"e259a0963f8b" class=3D"confluenceTd">
+<p local-id=3D"848b7b0b1672">MP3</p></td>
+</tr>
+<tr data-local-id=3D"958fb1573c99">
+<td data-local-id=3D"c7811ba8ff10" class=3D"confluenceTd">
+<p local-id=3D"eac844e94098"><strong>Document</strong></p></td>
+<td data-local-id=3D"7c1622503b14" class=3D"confluenceTd">
+<p local-id=3D"8948c6d8e555">PDF</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"4627f593-96db-485e-937d-66025da1e95c">
+<h1 local-id=3D"3d45cf41cd1b" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-ProgrammaticCampaignSupport"><strong>Programmatic Campaign Suppo=
+rt</strong></h1>
+<h3 local-id=3D"bdce8a522ae9" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-Programmatic-FriendlyOperatingSystems"><strong>Programmatic-Frie=
+ndly Operating Systems</strong></h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"08=
+ccd6e3-0610-4808-9de7-2f0a17fa3f8e" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"38bc1c19-300a-4055-984c-b07d49f8512a">
+<th data-highlight-colour=3D"#f0f1f2" data-local-id=3D"4419675a-db40-432e-b=
+8a8-83cf030c447b" class=3D"confluenceTh">
+<p local-id=3D"39d35aaa435c">Platform</p></th>
+<th data-highlight-colour=3D"#f0f1f2" data-local-id=3D"90c38177-8ac9-4e98-8=
+eb6-fbc8d4ce836e" class=3D"confluenceTh">
+<p local-id=3D"be0fffd47c41">Compatibility</p></th>
+<th data-highlight-colour=3D"#f0f1f2" data-local-id=3D"f3ff6980-83b8-4a11-b=
+e75-2872f751d0ec" class=3D"confluenceTh">
+<p local-id=3D"1ff599e516a3">Supported Formats</p></th>
+</tr>
+<tr data-local-id=3D"01af5945-aa41-4906-b11a-a26738520a51">
+<td data-highlight-colour=3D"#ffffff" data-local-id=3D"b76c70ea-dfe5-4107-8=
+472-7cfc69606fa8" class=3D"confluenceTd">
+<p local-id=3D"47c3ca36e5e6"><strong>Windows 10 &amp; Windows 11</strong></=
+p></td>
+<td data-highlight-colour=3D"#ffffff" data-local-id=3D"9e9937d1-9002-477c-9=
+5bb-4cd352339d0e" class=3D"confluenceTd">
+<p local-id=3D"e609e1046d03">Fully supported</p></td>
+<td data-highlight-colour=3D"#ffffff" data-local-id=3D"e5fc21c6-aaff-4675-b=
+81c-c7388b7e165d" class=3D"confluenceTd">
+<p local-id=3D"19eb89e51802">VAST, URL, HTML &amp; Offline/online Zip</p></=
+td>
+</tr>
+<tr data-local-id=3D"26349ab3-c2cb-4921-8c91-c297cf30c46d">
+<td data-highlight-colour=3D"#ffffff" data-local-id=3D"060c01c7-c994-4a10-8=
+d7a-a381b4a473ba" class=3D"confluenceTd">
+<p local-id=3D"dcb730b7eb6c"><strong>Android 11 and above</strong></p></td>
+<td data-highlight-colour=3D"#ffffff" data-local-id=3D"1e684a64-ea65-4afd-8=
+f5a-cd8c9cdfca35" class=3D"confluenceTd">
+<p local-id=3D"bb2f7b4eb92c">Fully supported if WebView Version is 100/abov=
+e</p></td>
+<td data-highlight-colour=3D"#ffffff" data-local-id=3D"04f323af-ea75-41c0-a=
+cd8-275d24878f9e" class=3D"confluenceTd">
+<p local-id=3D"9ebe032b83ca">VAST, URL, HTML (Online content)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 local-id=3D"79d9bb01f8c5" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-ImportantNotes:"><strong>Important Notes:</strong></h3>
+<ul local-id=3D"9c3df883-df81-4473-9f32-755139665b3a">
+<li local-id=3D"ae784246-21a9-40ea-9fd0-44c0a2485083">
+<p local-id=3D"59e2fcc9ee0e"><strong>VAST, URL, and HTML creatives require =
+modern OS versions</strong> due to browser engine and WebView dependencies.=
+</p></li>
+<li local-id=3D"b3820d0c-2d62-4797-ab83-40d80cabf614">
+<p local-id=3D"7cc81920db73">For best performance, <strong>Windows 11 or An=
+droid 11+</strong> is recommended for programmatic playback.</p></li>
+</ul>
+<p local-id=3D"e01de6c3eb37">For more detail please refer to this page:-<br=
+><a href=3D"https://movingwallshub.atlassian.net/wiki/spaces/ClientSupport/=
+pages/261324906/Device+Platform+Technical+Requirements" data-linked-resourc=
+e-id=3D"261324906" data-linked-resource-version=3D"3" data-linked-resource-=
+type=3D"page"><u>MW Content - Devices &amp; Platform Technical Requirement<=
+/u></a></p>
+<hr local-id=3D"e2d0126f4a6e">
+<h2 local-id=3D"d7e718026280" id=3D"MWContentSoftwareSupported&amp;SystemRe=
+quirements-RecomendedDevices"><strong>Recomended Devices</strong></h2>
+<ol start=3D"1" local-id=3D"e5abb38891cb">
+<li local-id=3D"e18f575889e5">
+<p local-id=3D"359b7dcca385"><a href=3D"https://movingwallshub.atlassian.ne=
+t/wiki/spaces/ClientSupport/pages/160172712/Recommended+Windows+Devices+for=
++LMX+Content" data-linked-resource-id=3D"160172712" data-linked-resource-ve=
+rsion=3D"1" data-linked-resource-type=3D"page">Windows</a></p></li>
+<li local-id=3D"5e0467f2df80">
+<p local-id=3D"63b49a0adc5e"><a href=3D"https://movingwallshub.atlassian.ne=
+t/wiki/spaces/ClientSupport/pages/160172736/Recommended+Linux+Devices+for+M=
+W+Content" data-linked-resource-id=3D"160172736" data-linked-resource-versi=
+on=3D"2" data-linked-resource-type=3D"page">Linux</a></p></li>
+<li local-id=3D"385289216468">
+<p local-id=3D"156ef4d2f005"><a href=3D"https://movingwallshub.atlassian.ne=
+t/wiki/spaces/ClientSupport/pages/160172679/Recommended+Android+Devices+for=
++MW+Content" data-linked-resource-id=3D"160172679" data-linked-resource-ver=
+sion=3D"4" data-linked-resource-type=3D"page">Android</a></p></li>
+<li local-id=3D"4ab1fa34bff3">
+<p local-id=3D"b5c90c89c8d6"><a href=3D"https://movingwallshub.atlassian.ne=
+t/wiki/spaces/ClientSupport/pages/160172690/Recommended+LG+webOS+Devices+fo=
+r+MW+Content" data-linked-resource-id=3D"160172690" data-linked-resource-ve=
+rsion=3D"2" data-linked-resource-type=3D"page">LG WebOS</a></p></li>
+<li local-id=3D"c8d0acc7b42b">
+<p local-id=3D"458cb2712224"><a href=3D"https://movingwallshub.atlassian.ne=
+t/wiki/spaces/ClientSupport/pages/160172701/Recommended+BrightSign+Devices+=
+for+MW+Content" data-linked-resource-id=3D"160172701" data-linked-resource-=
+version=3D"2" data-linked-resource-type=3D"page">BrightSign</a></p></li>
+</ol>
+    </div>
+</body>
+</html>
+------=_Part_72_115815636.1780547060211--

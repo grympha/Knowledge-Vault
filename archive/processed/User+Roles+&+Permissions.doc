@@ -1,0 +1,346 @@
+Date: Thu, 4 Jun 2026 04:21:57 +0000 (UTC)
+Message-ID: <296688007.65.1780546917321@1a74aea26354>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_64_619648616.1780546917321"
+
+------=_Part_64_619648616.1780546917321
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>User Roles &amp; Permissions</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>User Roles &amp; Permissions</h1>
+    <div class=3D"Section1">
+        <h3 local-id=3D"a15e6a3cdde4" id=3D"UserRoles&amp;Permissions-UserR=
+olesandPermissions">User Roles and Permissions</h3>
+<h4 local-id=3D"d0bf3e73c712" id=3D"UserRoles&amp;Permissions-1.TenantAdmin=
+"><strong>1. Tenant Admin</strong></h4>
+<p local-id=3D"6d7d40b8d31b">Has the highest level of access. Responsible f=
+or managing all tenant-wide configurations, user roles, devices, and full c=
+ontent workflows.</p>
+<ul local-id=3D"59e0c8a8a71c">
+<li local-id=3D"b3a39a5d2ab7">
+<p local-id=3D"a3a3a6027dfb">Full access to all features</p></li>
+<li local-id=3D"0c3db4122621">
+<p local-id=3D"ef6bcd1e0f8b">Create/edit/delete content</p></li>
+<li local-id=3D"6eafb071d281">
+<p local-id=3D"b4b8703e69d9">Schedule and publish content</p></li>
+<li local-id=3D"42985f1dcb21">
+<p local-id=3D"c28bd1576f2b">Approve content</p></li>
+<li local-id=3D"dab4ca806bba">
+<p local-id=3D"06218a6b83e6">Restart device</p></li>
+<li local-id=3D"1f3aa6ddd28c">
+<p local-id=3D"603fd50e142f">Manage devices and users</p></li>
+<li local-id=3D"0f83af2b3db0">
+<p local-id=3D"be19c6d81560">View full activity logs</p></li>
+</ul>
+<h4 local-id=3D"6070d5c60e00" id=3D"UserRoles&amp;Permissions-2.ProjectAdmi=
+n"><strong>2. Project Admin</strong></h4>
+<p local-id=3D"3e2c881d511a">Handles content and device control within thei=
+r assigned network scope. Cannot manage global user roles.</p>
+<ul local-id=3D"828a715c65e9">
+<li local-id=3D"293d881da9ae">
+<p local-id=3D"6d62896dd732">Full access to all features to specific assign=
+ network settings</p></li>
+<li local-id=3D"a77f67b3d85c">
+<p local-id=3D"899a270caa3c">Can manage screens and scheduling</p></li>
+<li local-id=3D"09cbd1b19791">
+<p local-id=3D"836627360a76">Can approve and publish content</p></li>
+<li local-id=3D"2f52526f8011">
+<p local-id=3D"52d3330fbd58">Cannot manage tenant-wide user permissions</p>=
+</li>
+<li local-id=3D"9935fd65d49c">
+<p local-id=3D"ce3324c0f006">Can restart devices</p></li>
+</ul>
+<h4 local-id=3D"0d17e0f43ebf" id=3D"UserRoles&amp;Permissions-3.ContentCrea=
+tor"><strong>3. Content Creator</strong></h4>
+<p local-id=3D"b3a095c41e09">Creates and prepares content for approval. Can=
+not publish or push content live without approval.</p>
+<ul local-id=3D"ae8f51c5129a">
+<li local-id=3D"e85024f24520">
+<p local-id=3D"b9ee26d5a9dc">Can schedule content</p></li>
+<li local-id=3D"d7fe339da306">
+<p local-id=3D"dbe699260a8e">Can edit scheduled content <strong>before</str=
+ong> it is approved by Admin use or Content Approver</p></li>
+<li local-id=3D"602cee710d69">
+<p local-id=3D"847b7108bdb3">Cannot publish content</p></li>
+<li local-id=3D"8a87824e1f9b">
+<p local-id=3D"c99af6933283">Cannot restart devices</p></li>
+<li local-id=3D"65eeb0ccbe90">
+<p local-id=3D"b3f4d9aade61">Cannot delete approved or published content</p=
+></li>
+<li local-id=3D"9fdfcacd5a54">
+<p local-id=3D"517ba4a5cbcf">All content scheduled will go into <strong>Pen=
+ding</strong> status</p></li>
+<li local-id=3D"eb68ea595959">
+<p local-id=3D"f92861f9b690">Do not have access to Devices Manager</p></li>
+</ul>
+<h4 local-id=3D"f21a81092327" id=3D"UserRoles&amp;Permissions-4.ContentAppr=
+over"><strong>4. Content Approver</strong></h4>
+<p local-id=3D"560f7e46d3ab">Reviews and approves pending content. Can sche=
+dule and publish their own but has limited modification rights post-publish=
+.</p>
+<ul local-id=3D"58c2a22ddcd0">
+<li local-id=3D"a9302b1381b3">
+<p local-id=3D"580e55968ae0">Can approve content scheduled by Content Creat=
+ors</p></li>
+<li local-id=3D"9813d27f33b0">
+<p local-id=3D"ad43af586891">Can schedule and publish own content</p></li>
+<li local-id=3D"33e1d24e9b4b">
+<p local-id=3D"75e264a1cb35">Cannot edit or delete content once published</=
+p></li>
+<li local-id=3D"9b35aa07cf52">
+<p local-id=3D"fc83ce2c52fc">Do not have access to Devices Manager</p></li>
+</ul>
+<h4 local-id=3D"4639f083e9a3" id=3D"UserRoles&amp;Permissions-5.MediaPartne=
+r"><strong>5. Media Partner</strong></h4>
+<p local-id=3D"5cbc9de4d9ee">Has restricted access to monitor assigned camp=
+aigns without any modification rights.</p>
+<ul local-id=3D"c66478ebcd2b">
+<li local-id=3D"97ecb6c3faf2">
+<p local-id=3D"738cf94559ba">View-only access to campaigns and content rela=
+ted to their own network</p></li>
+<li local-id=3D"31b554103e5e">
+<p local-id=3D"6e677528188d">Cannot schedule, edit, or publish content</p><=
+/li>
+<li local-id=3D"47d8520bf380">
+<p local-id=3D"e1ac970ca212">Cannot restart devices</p></li>
+</ul>
+<h4 local-id=3D"50d51b04c799" id=3D"UserRoles&amp;Permissions-6.MonitorUser=
+"><strong>6. Monitor User</strong></h4>
+<p local-id=3D"125cb761e2d1">Strictly for monitoring live performance of de=
+vices and campaigns without any control permissions.</p>
+<ul local-id=3D"59e2c54808bc">
+<li local-id=3D"c82f32a152db">
+<p local-id=3D"b43eb0732ab1">View-only access to real-time screen status an=
+d device status</p></li>
+<li local-id=3D"3417dec4066b">
+<p local-id=3D"0302dcbe59bd">Can view live playback data</p></li>
+<li local-id=3D"6dfe87007b5c">
+<p local-id=3D"06b154132b0b">Cannot schedule or approve content</p></li>
+<li local-id=3D"325f8e0c1d43">
+<p local-id=3D"f9b6ac517cba">Cannot restart devices</p></li>
+</ul>
+    </div>
+</body>
+</html>
+------=_Part_64_619648616.1780546917321--

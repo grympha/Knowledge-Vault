@@ -1,0 +1,407 @@
+Date: Thu, 4 Jun 2026 04:24:51 +0000 (UTC)
+Message-ID: <2090511580.79.1780547091364@83e30ca3fd47>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_78_835264928.1780547091364"
+
+------=_Part_78_835264928.1780547091364
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Recommended Linux Devices for MW Content</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Recommended Linux Devices for MW Content</h1>
+    <div class=3D"Section1">
+        <h3 local-id=3D"ae2bfd09137f" id=3D"RecommendedLinuxDevicesforMWCon=
+tent-MWContentRequirementforLinux"><strong>MW Content Requirement for Linux=
+</strong></h3>
+<ul local-id=3D"7297628522b0">
+<li local-id=3D"cdc4d699924d">
+<p local-id=3D"0204b3f07374"><strong>OS</strong>: Ubuntu 18.04 LTS and abov=
+e</p></li>
+<li local-id=3D"4d60e248ef34">
+<p local-id=3D"f1ee924b001f"><strong>Processor</strong>:</p>
+<ul local-id=3D"f566b68c1fba">
+<li local-id=3D"99c2d1cd8427">
+<p local-id=3D"5d9b7159c243">Recommended: Intel Core i5, i7</p></li>
+<li local-id=3D"25f26f5905fe">
+<p local-id=3D"e932835325e4">Minimum: Intel Pentium II, III</p></li>
+</ul></li>
+<li local-id=3D"d76020621a97">
+<p local-id=3D"9fa19f5dd366"><strong>System Type</strong>: 64-bit (recommen=
+ded)</p></li>
+<li local-id=3D"6e07bda8c7bc">
+<p local-id=3D"05e25b72e9cb"><strong>RAM / Graphics</strong>:</p>
+<ul local-id=3D"c8a5e4288974">
+<li local-id=3D"28a57238fc70">
+<p local-id=3D"7a29e843dc9b">Recommended: 8 GB RAM or above</p></li>
+<li local-id=3D"862594031c1b">
+<p local-id=3D"fefaf26c0fa3">Minimum: 4 GB RAM + 1 GB Graphics Card</p></li=
+>
+</ul></li>
+</ul>
+<hr local-id=3D"1703eed16568">
+<h3 local-id=3D"5ab69934d0f9" id=3D"RecommendedLinuxDevicesforMWContent-Rec=
+ommendation"><strong>Recommendation</strong></h3>
+<p local-id=3D"52cfa1fecc58">For professional-grade signage and compatibili=
+ty with MW Content:</p>
+<ul local-id=3D"d63ced65b2e3">
+<li local-id=3D"cc263d8d6c84">
+<p local-id=3D"5eb071f2fe5e">Stick with <strong>Intel NUC</strong>, <strong=
+>Lenovo Tiny</strong>, or <strong>ASUS PN</strong> series.</p></li>
+<li local-id=3D"a2a36f1e2a9e">
+<p local-id=3D"13ed73f0f478">Make sure the device has <strong>hardware-acce=
+lerated video support</strong> and a <strong>dedicated GPU or strong iGPU</=
+strong> (e.g., Intel Iris Xe).</p></li>
+</ul>
+<p local-id=3D"05d0fdc0951e"></p>
+<h3 local-id=3D"86650f85bf2d" id=3D"RecommendedLinuxDevicesforMWContent-Rec=
+ommendedLinuxSignagePlayers/MiniPCs"><strong>Recommended Linux Signage Play=
+ers / Mini PCs</strong></h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"af=
+f7bc24-eb11-4986-8158-4b318dc881cc" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"8fb90001a36a">
+<th data-local-id=3D"7d34a4af5e98" class=3D"confluenceTh">
+<p local-id=3D"d3a7fe3934ca"><strong>Device</strong></p></th>
+<th data-local-id=3D"4e90c5464bb5" class=3D"confluenceTh">
+<p local-id=3D"08404331ed61"><strong>Processor</strong></p></th>
+<th data-local-id=3D"883e1a877396" class=3D"confluenceTh">
+<p local-id=3D"8f33fcc17950"><strong>RAM / Storage</strong></p></th>
+<th data-local-id=3D"b0efe5920a37" class=3D"confluenceTh">
+<p local-id=3D"238129016b9a"><strong>Preinstalled OS</strong></p></th>
+<th data-local-id=3D"9eb3cd8e452e" class=3D"confluenceTh">
+<p local-id=3D"ee1712cd3140"><strong>Notes</strong></p></th>
+</tr>
+<tr data-local-id=3D"269b5073090c">
+<td data-local-id=3D"a9ef726a9c72" class=3D"confluenceTd">
+<p local-id=3D"30d9cb67accf"><strong>Intel NUC 11/12</strong></p></td>
+<td data-local-id=3D"6a9b944547eb" class=3D"confluenceTd">
+<p local-id=3D"70043bf69ff6">Intel Core i5/i7</p></td>
+<td data-local-id=3D"66d63a8ffade" class=3D"confluenceTd">
+<p local-id=3D"6ad2508997d2">8 GB / 256 GB SSD+</p></td>
+<td data-local-id=3D"cabb239b04ef" class=3D"confluenceTd">
+<p local-id=3D"bc15a5b87a01">Ubuntu 20.04 LTS</p></td>
+<td data-local-id=3D"542fcb207085" class=3D"confluenceTd">
+<p local-id=3D"5e824cd11ca1">Compact, powerful, highly customizable, long-t=
+erm reliability</p></td>
+</tr>
+<tr data-local-id=3D"a85d5c828180">
+<td data-local-id=3D"995de17427e8" class=3D"confluenceTd">
+<p local-id=3D"694541b31468"><strong>ASUS PN50 / PN63</strong></p></td>
+<td data-local-id=3D"1541471730c5" class=3D"confluenceTd">
+<p local-id=3D"1d7ccc87899b">AMD Ryzen 5 / Intel i5</p></td>
+<td data-local-id=3D"9c00f62fd178" class=3D"confluenceTd">
+<p local-id=3D"eb7e56782491">8=E2=80=9316 GB RAM / SSD</p></td>
+<td data-local-id=3D"a373e080de7e" class=3D"confluenceTd">
+<p local-id=3D"eeb772c05e49">Ubuntu / Bare Metal</p></td>
+<td data-local-id=3D"45c28ba1459e" class=3D"confluenceTd">
+<p local-id=3D"bb90b4a75890">Energy-efficient, multiple display outputs, gr=
+eat for media-rich signage</p></td>
+</tr>
+<tr data-local-id=3D"0ef277658231">
+<td data-local-id=3D"acb369ae019d" class=3D"confluenceTd">
+<p local-id=3D"299216de2ac8"><strong>Lenovo ThinkCentre M Series Tiny</stro=
+ng></p></td>
+<td data-local-id=3D"5a06e9c365cb" class=3D"confluenceTd">
+<p local-id=3D"e5b20c04e864">Intel Core i5/i7</p></td>
+<td data-local-id=3D"658e0664c143" class=3D"confluenceTd">
+<p local-id=3D"006b5ee9e18f">8=E2=80=9316 GB RAM / SSD</p></td>
+<td data-local-id=3D"8705d0c4ad3f" class=3D"confluenceTd">
+<p local-id=3D"6ffb90ead3e5">Ubuntu (optional)</p></td>
+<td data-local-id=3D"65f963196ccb" class=3D"confluenceTd">
+<p local-id=3D"9e6991367fb0">Business-grade mini-PC, fan-cooled for continu=
+ous performance</p></td>
+</tr>
+<tr data-local-id=3D"0ef538c783aa">
+<td data-local-id=3D"2c79c701e3b3" class=3D"confluenceTd">
+<p local-id=3D"12c73dfe3e05"><strong>Zotac ZBOX CI662 Nano</strong></p></td=
+>
+<td data-local-id=3D"f9dda1c54030" class=3D"confluenceTd">
+<p local-id=3D"e139d6952ea5">Intel Core i7</p></td>
+<td data-local-id=3D"da2c5e33efc7" class=3D"confluenceTd">
+<p local-id=3D"99d196b5c92e">8 GB RAM / 256 GB SSD</p></td>
+<td data-local-id=3D"6ad65812ee65" class=3D"confluenceTd">
+<p local-id=3D"67c6e3fce881">Ubuntu 22.04 LTS</p></td>
+<td data-local-id=3D"5e61cd093cc9" class=3D"confluenceTd">
+<p local-id=3D"2edd6044a775">Fanless, silent operation, good for office or =
+store environments</p></td>
+</tr>
+<tr data-local-id=3D"23d273acf1ee">
+<td data-local-id=3D"f26fb091c7a6" class=3D"confluenceTd">
+<p local-id=3D"f2aee43291ce"><strong>System76 Meerkat</strong></p></td>
+<td data-local-id=3D"03b65fedfe1a" class=3D"confluenceTd">
+<p local-id=3D"e587d25e5636">Intel Core i5/i7</p></td>
+<td data-local-id=3D"1d658e6643c0" class=3D"confluenceTd">
+<p local-id=3D"72b2ff5a9413">8=E2=80=9332 GB RAM / SSD</p></td>
+<td data-local-id=3D"7c9edba41c45" class=3D"confluenceTd">
+<p local-id=3D"e7f89f7dd28a">Pop!_OS (Ubuntu-based)</p></td>
+<td data-local-id=3D"b5395d7bf1f3" class=3D"confluenceTd">
+<p local-id=3D"41fcdf5f8800">Linux-first vendor, very stable for media and =
+dev use</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"8d88feb35cf4">
+<h3 local-id=3D"1f68437cd26d" id=3D"RecommendedLinuxDevicesforMWContent-Opt=
+ionalLinuxBoardsforCustomProjects(AdvancedUsers)"><strong>Optional Linux Bo=
+ards for Custom Projects (Advanced Users)</strong></h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"f8=
+090493-2eec-4693-820d-b19c78e3a903" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"ee799c3eff8f">
+<th data-local-id=3D"db1e121a4122" class=3D"confluenceTh">
+<p local-id=3D"2f4ad8fbeafd"><strong>Board</strong></p></th>
+<th data-local-id=3D"c586821eca1f" class=3D"confluenceTh">
+<p local-id=3D"b985c97f5ef8"><strong>Processor</strong></p></th>
+<th data-local-id=3D"a3567e1a918e" class=3D"confluenceTh">
+<p local-id=3D"c04c473b2629"><strong>Notes</strong></p></th>
+</tr>
+<tr data-local-id=3D"13f7a7a0e66a">
+<td data-local-id=3D"c34b32a11da3" class=3D"confluenceTd">
+<p local-id=3D"05fc8a99925d"><strong>Raspberry Pi 4 (8 GB)</strong></p></td=
+>
+<td data-local-id=3D"3a3ee4cddccb" class=3D"confluenceTd">
+<p local-id=3D"6d76af5ce1b9">ARM Cortex-A72 Quad-Core</p></td>
+<td data-local-id=3D"2a2797576095" class=3D"confluenceTd">
+<p local-id=3D"9d8139f7ea44">Ubuntu Server/Desktop support, requires optimi=
+zations for smooth playback</p></td>
+</tr>
+<tr data-local-id=3D"68a3af379f23">
+<td data-local-id=3D"a068c5c69e30" class=3D"confluenceTd">
+<p local-id=3D"91e1d44bda79"><strong>ODROID-N2+</strong></p></td>
+<td data-local-id=3D"2f2bd24a0395" class=3D"confluenceTd">
+<p local-id=3D"284a61528299">ARM Cortex-A73/A53</p></td>
+<td data-local-id=3D"75902f9ef5bb" class=3D"confluenceTd">
+<p local-id=3D"9e2d4b23c331">Supports Ubuntu 20.04, great graphics, fast bo=
+ot</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"7b999167c8d9">
+    </div>
+</body>
+</html>
+------=_Part_78_835264928.1780547091364--

@@ -1,0 +1,370 @@
+Date: Thu, 4 Jun 2026 04:24:39 +0000 (UTC)
+Message-ID: <221903936.57.1780547079061@9539e3a5835b>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_56_753233229.1780547079061"
+
+------=_Part_56_753233229.1780547079061
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Recommended BrightSign Devices for MW Content</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Recommended BrightSign Devices for MW Content</h1>
+    <div class=3D"Section1">
+        <h3 local-id=3D"e3881c8fe78a" id=3D"RecommendedBrightSignDevicesfor=
+MWContent-MWContentRequirementforBrightSign"><strong>MW Content Requirement=
+ for BrightSign</strong></h3>
+<ul local-id=3D"a952487ca40a">
+<li local-id=3D"d970153ed190">
+<p local-id=3D"7e9685b4321f"><strong>OS</strong>: BrightSign OS version 6.2=
+</p></li>
+<li local-id=3D"e0ab33ac62ab">
+<p local-id=3D"59cbd0c7a36d"><strong>Processor</strong>: ARM Cortex-A15, Qu=
+ad-Core 1.0=E2=80=932.0 GHz</p></li>
+<li local-id=3D"572c3b1f0988">
+<p local-id=3D"a0eb93c358f6"><strong>System Type</strong>: 64-bit (recommen=
+ded)</p></li>
+<li local-id=3D"f3a837d67cc3">
+<p local-id=3D"9a259a430f2e"><strong>RAM / Storage</strong>:</p>
+<ul local-id=3D"f9ff549f7e9f">
+<li local-id=3D"702e7d66577d">
+<p local-id=3D"2179bdb259b3">Recommended: 4 GB RAM / 16 GB ROM</p></li>
+<li local-id=3D"2da29304ab4d">
+<p local-id=3D"9e8ab9af4866">Minimum: 2 GB RAM / 8 GB ROM</p></li>
+</ul></li>
+<li local-id=3D"1c9b5204fe20">
+<p local-id=3D"c78165383d36"><strong>Tested Compatibility</strong>: XT1143,=
+ HD224, HS123</p></li>
+</ul>
+<hr local-id=3D"6c64010417f2">
+<h3 local-id=3D"0dbf0def30aa" id=3D"RecommendedBrightSignDevicesforMWConten=
+t-Notes">Notes</h3>
+<ul local-id=3D"a3fba81234d8">
+<li local-id=3D"1d5e1f37a09c">
+<p local-id=3D"fa189b932a99">All models must be updated to <strong>OS versi=
+on 6.2 or later</strong> for full MW Content compatibility.</p></li>
+<li local-id=3D"5b6d6560b916">
+<p local-id=3D"dabc708a886d">MW Content has been <strong>successfully teste=
+d on XT1143 and HD224</strong> with stable results.</p></li>
+<li local-id=3D"1665e8fde090">
+<p local-id=3D"bfbaa0d5fafb">When deploying multiple units, use <strong>Bri=
+ghtAuthor:connected</strong> or <strong>BSN.cloud</strong> for device and c=
+ontent management.</p></li>
+</ul>
+<p local-id=3D"5f5e49196019"></p>
+<h3 local-id=3D"be33539ca0d6" id=3D"RecommendedBrightSignDevicesforMWConten=
+t-RecommendedModels"><strong>Recommended Models</strong></h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"82=
+4ebd1c-7314-474f-9d83-c787b95d7048" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"3953a41f4fe5">
+<th data-local-id=3D"74da01eb7548" class=3D"confluenceTh">
+<p local-id=3D"e3922b32fc6e"><strong>Model</strong></p></th>
+<th data-local-id=3D"9b0bdbd70983" class=3D"confluenceTh">
+<p local-id=3D"1bc9c689b7ba"><strong>Performance Tier</strong></p></th>
+<th data-local-id=3D"9532aa910f1c" class=3D"confluenceTh">
+<p local-id=3D"6a4cef6bc723"><strong>Processor</strong></p></th>
+<th data-local-id=3D"43cdde9fbb81" class=3D"confluenceTh">
+<p local-id=3D"3b43a53cc636"><strong>Memory</strong></p></th>
+<th data-local-id=3D"f9dafb49af17" class=3D"confluenceTh">
+<p local-id=3D"ba923a963e0d"><strong>Key Features</strong></p></th>
+</tr>
+<tr data-local-id=3D"6aafe4240d64">
+<td data-local-id=3D"ddffb52d34d0" class=3D"confluenceTd">
+<p local-id=3D"6197985caa31"><strong>BrightSign XT1143</strong></p></td>
+<td data-local-id=3D"2360969aed1d" class=3D"confluenceTd">
+<p local-id=3D"e7abd7511704">High-End</p></td>
+<td data-local-id=3D"d474f2aa266c" class=3D"confluenceTd">
+<p local-id=3D"9beb595cd4d4">ARM Cortex-A15 Quad-Core (2.0 GHz)</p></td>
+<td data-local-id=3D"5963e93453fb" class=3D"confluenceTd">
+<p local-id=3D"b5b9aa40d804">4 GB RAM / 16 GB ROM</p></td>
+<td data-local-id=3D"3da4b51fb106" class=3D"confluenceTd">
+<p local-id=3D"3e6e850de67f">Dual 4K playback, advanced HTML5 rendering, GP=
+IO &amp; interactive capabilities</p></td>
+</tr>
+<tr data-local-id=3D"7e3c94e9bac5">
+<td data-local-id=3D"f3ff2800072d" class=3D"confluenceTd">
+<p local-id=3D"076ae5d047e6"><strong>BrightSign HD224</strong></p></td>
+<td data-local-id=3D"7d7549f70dc0" class=3D"confluenceTd">
+<p local-id=3D"c026df34d621">Mid-Range</p></td>
+<td data-local-id=3D"06a33d6086e4" class=3D"confluenceTd">
+<p local-id=3D"374d6a3a4d23">ARM Cortex-A15 Quad-Core (1.2 GHz)</p></td>
+<td data-local-id=3D"807a06081131" class=3D"confluenceTd">
+<p local-id=3D"0d2a38f6e7c9">2 GB RAM / 8 GB ROM</p></td>
+<td data-local-id=3D"dc8a04d673a0" class=3D"confluenceTd">
+<p local-id=3D"adf9e88d361a">Full HD playback, HTML5 support, affordable an=
+d widely used for digital signage</p></td>
+</tr>
+<tr data-local-id=3D"1003f623b607">
+<td data-local-id=3D"28bbe9f0b3a7" class=3D"confluenceTd">
+<p local-id=3D"1ce00dcc3e8f"><strong>BrightSign HS123</strong></p></td>
+<td data-local-id=3D"04cf64070cf6" class=3D"confluenceTd">
+<p local-id=3D"cc94ebbb9d5c">Entry-Level</p></td>
+<td data-local-id=3D"8934e9fdac87" class=3D"confluenceTd">
+<p local-id=3D"174077142b47">ARM Cortex-A15 Quad-Core (1.0 GHz)</p></td>
+<td data-local-id=3D"bdce1753fed9" class=3D"confluenceTd">
+<p local-id=3D"136a96b41812">2=E2=80=934 GB RAM / 8=E2=80=9316 GB ROM</p></=
+td>
+<td data-local-id=3D"17e967a5be25" class=3D"confluenceTd">
+<p local-id=3D"2ae0c04f53d9">Verified by LMX team, efficient for basic play=
+back</p></td>
+</tr>
+<tr data-local-id=3D"f53ecfda922e">
+<td data-local-id=3D"5a044b061822" class=3D"confluenceTd">
+<p local-id=3D"2b30d081e85c"><strong>BrightSign LS425</strong></p></td>
+<td data-local-id=3D"ff336830b4e1" class=3D"confluenceTd">
+<p local-id=3D"e7fe4c9fd898">Budget</p></td>
+<td data-local-id=3D"42d66891bae0" class=3D"confluenceTd">
+<p local-id=3D"644d2a402c2f">ARM Cortex-A53 Quad-Core</p></td>
+<td data-local-id=3D"29e7f4dfc491" class=3D"confluenceTd">
+<p local-id=3D"1c3f2e8ab6dd">2 GB RAM / 8 GB ROM</p></td>
+<td data-local-id=3D"366aa5caaa5f" class=3D"confluenceTd">
+<p local-id=3D"bccc2782c76d">Entry-level HTML5 support, affordable, good fo=
+r image/video loop displays</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"a521cd7de21f">
+<h3 local-id=3D"d1e8105b7e30" id=3D"RecommendedBrightSignDevicesforMWConten=
+t-ModelRecommendationsbyUseCase"><strong>Model Recommendations by Use Case<=
+/strong></h3>
+<ul local-id=3D"9a5f57751e63">
+<li local-id=3D"b7d8ac929ee3">
+<p local-id=3D"cc1f8dc1e17b"><strong>For high-end signage</strong> (dual 4K=
+, complex HTML5, multiple zones):<br>
+=E2=86=92 <strong>XT1143</strong></p></li>
+<li local-id=3D"11c21289a903">
+<p local-id=3D"e5688103b049"><strong>For general Full HD digital signage</s=
+trong> (videos, images, basic interactivity):<br>
+=E2=86=92 <strong>HD224</strong>, <strong>HS123</strong></p></li>
+<li local-id=3D"0b03edad5c75">
+<p local-id=3D"7dc87975cd46"><strong>For simple static or looped content</s=
+trong> (low-cost deployment):<br>
+=E2=86=92 <strong>LS425</strong></p></li>
+</ul>
+<hr local-id=3D"0ccfdd6bf6d9">
+    </div>
+</body>
+</html>
+------=_Part_56_753233229.1780547079061--

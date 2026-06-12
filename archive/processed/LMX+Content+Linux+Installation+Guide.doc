@@ -1,0 +1,437 @@
+Date: Thu, 4 Jun 2026 04:25:04 +0000 (UTC)
+Message-ID: <1985639624.81.1780547104145@83e30ca3fd47>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_80_839740360.1780547104145"
+
+------=_Part_80_839740360.1780547104145
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>LMX Content Linux Installation Guide</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>LMX Content Linux Installation Guide</h1>
+    <div class=3D"Section1">
+        <h1 local-id=3D"1f04fe39b8af" id=3D"LMXContentLinuxInstallationGuid=
+e-StepstoRunonUbuntu/Linux"><strong>Steps to Run on Ubuntu/Linux</strong></=
+h1>
+<h2 local-id=3D"349f393de6d2" id=3D"LMXContentLinuxInstallationGuide-Downlo=
+ad/CopyFile">Download / Copy File</h2>
+<p local-id=3D"817c0b435652">Place the AppImage file into desired directory=
+.</p>
+<p local-id=3D"4f14cd45eb77">Example:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">Downloa=
+ds/
+or
+/home/user/LMX/</pre>
+</div>
+</div>
+<hr local-id=3D"32989b16-2f7c-48a9-bbdb-7134570c1c04">
+<h2 local-id=3D"d6212ccc58f9" id=3D"LMXContentLinuxInstallationGuide-OpenTe=
+rminal">Open Terminal</h2>
+<p local-id=3D"9628bb6595f8">Navigate to file location:</p>
+<p local-id=3D"2f94b86b3af7">Example:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">cd ~/Do=
+wnloads</pre>
+</div>
+</div>
+<hr local-id=3D"222c8303-5b57-4870-95e1-b092f402bd95">
+<h2 local-id=3D"257ba6361eb0" id=3D"LMXContentLinuxInstallationGuide-GrantE=
+xecutePermission">Grant Execute Permission</h2>
+<p local-id=3D"e1ee0ab3f49f">Run:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">chmod +=
+x mac-media-player-1.0.35_SR.AppImage</pre>
+</div>
+</div>
+<hr local-id=3D"a98a0f83-24d4-43ee-9fad-f7b4dfda8cab">
+<h2 local-id=3D"33e1ec7dfb29" id=3D"LMXContentLinuxInstallationGuide-Launch=
+theApplication">Launch the Application</h2>
+<p local-id=3D"5ff12adb5a4e">Run:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">./mac-m=
+edia-player-1.0.35_SR.AppImage</pre>
+</div>
+</div>
+<hr local-id=3D"925989b9-0b7e-43ef-8c6f-3e87351812c6">
+<h1 local-id=3D"4bcd427bc388" id=3D"LMXContentLinuxInstallationGuide-PairDe=
+vicewithCMS"><strong>Pair Device with CMS</strong></h1>
+<p local-id=3D"78015fae26fe">Once application launches:</p>
+<ul local-id=3D"bef895d1-e24b-42e3-b218-49194801e3d2">
+<li local-id=3D"b27c9e1d-02c4-48c2-af38-c5cb6c8d1274">
+<p local-id=3D"a0b3de3487a7">Copy verification code</p></li>
+<li local-id=3D"f218ae7f-9945-4b74-af05-4e4db49a93a2">
+<p local-id=3D"964d8c0faa92">Create device in CMS</p></li>
+<li local-id=3D"91a4aee7-4e3a-4a4c-adc1-be77e51945b4">
+<p local-id=3D"104802abfd02">Pair device</p></li>
+</ul>
+<hr local-id=3D"bd9a2350-7350-4791-930d-68bdfe1dc529">
+<h1 local-id=3D"d71c181c95a2" id=3D"LMXContentLinuxInstallationGuide-Option=
+al=E2=80=93CreateDesktopShortcut"><strong>Optional =E2=80=93 Create Desktop=
+ Shortcut</strong></h1>
+<h2 local-id=3D"440e1085f4ee" id=3D"LMXContentLinuxInstallationGuide-Create=
+shortcut:">Create shortcut:</h2>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">nano ~/=
+.local/share/applications/lmxcontent.desktop</pre>
+</div>
+</div>
+<p local-id=3D"73152dd5178f">Example:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">[Deskto=
+p Entry]
+Name=3DLMX Content
+Exec=3D/home/user/Downloads/mac-media-player-1.0.35_SR.AppImage
+Icon=3Dutilities-terminal
+Type=3DApplication
+Categories=3DUtility;</pre>
+</div>
+</div>
+<hr local-id=3D"b53d58cf-b525-443f-ba7c-b63106b913ef">
+<h1 local-id=3D"d6c3c89aa2c0" id=3D"LMXContentLinuxInstallationGuide-Option=
+al=E2=80=93AutoLaunchonStartup"><strong>Optional =E2=80=93 Auto Launch on S=
+tartup</strong></h1>
+<p local-id=3D"3690113dbc7d">Go to:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">Startup=
+ Applications</pre>
+</div>
+</div>
+<p local-id=3D"0a2362dac86e">Add:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">/path/m=
+ac-media-player-1.0.35_SR.AppImage</pre>
+</div>
+</div>
+<hr local-id=3D"558d0128-6ade-4afb-ae21-3616b6ffefb9">
+<h1 local-id=3D"00a52507331d" id=3D"LMXContentLinuxInstallationGuide-Common=
+LinuxIssues"><strong>Common Linux Issues</strong></h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"df=
+2a4bcf-4bee-4fd2-9d9f-11bb5a8ca00d" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"3af44988-062d-450b-b721-6a2a9a3dc67d">
+<th data-local-id=3D"b4b93b61-8679-4326-868d-c5aeeaac3f46" class=3D"conflue=
+nceTh">
+<p local-id=3D"d37bf0da1089">Issue</p></th>
+<th data-local-id=3D"507755a3-cf1b-4928-a031-04cedc840149" class=3D"conflue=
+nceTh">
+<p local-id=3D"36280c84a29c">Fix</p></th>
+</tr>
+<tr data-local-id=3D"76c17b1a-6706-4ca3-842f-80a4f86ee7c4">
+<td data-local-id=3D"0bc53c50-c721-4b54-ab49-8600080e5eb5" class=3D"conflue=
+nceTd">
+<p local-id=3D"01d673d0af19">Permission denied</p></td>
+<td data-local-id=3D"249ce350-e149-4f8d-bd6d-559a8b1f7f32" class=3D"conflue=
+nceTd">
+<p local-id=3D"8d56434c2167">chmod +x</p></td>
+</tr>
+<tr data-local-id=3D"d4ba4b6e-2c22-4173-91e3-8734eed125bd">
+<td data-local-id=3D"4cbea288-cb82-48b0-8b53-ebcab9962d0c" class=3D"conflue=
+nceTd">
+<p local-id=3D"90743280a499">App not launching</p></td>
+<td data-local-id=3D"637b92c2-e30f-4b45-87bb-596ebf900f14" class=3D"conflue=
+nceTd">
+<p local-id=3D"c8f3e6f901e1">install libfuse2</p></td>
+</tr>
+<tr data-local-id=3D"79830e5f-de6c-44fd-bd92-d6ee728d95cb">
+<td data-local-id=3D"755dcf65-2805-4861-b8c8-ce0f1de96bef" class=3D"conflue=
+nceTd">
+<p local-id=3D"fafda8c7a479">Black screen</p></td>
+<td data-local-id=3D"2a9a3d90-443e-471b-93fe-c1d997543851" class=3D"conflue=
+nceTd">
+<p local-id=3D"108f8b8043ac">GPU acceleration issue</p></td>
+</tr>
+<tr data-local-id=3D"71e08e12-3aa3-4446-b148-157597f359a6">
+<td data-local-id=3D"fde6a522-3d58-4956-96e0-c2c715aa4abe" class=3D"conflue=
+nceTd">
+<p local-id=3D"9c4ae4622113">Verification not showing</p></td>
+<td data-local-id=3D"656a9227-c83d-48ea-960d-580bf324eec6" class=3D"conflue=
+nceTd">
+<p local-id=3D"65452408d9bc">firewall/network</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr local-id=3D"194b3069-b5c2-4f64-a566-b1ea54e4ea23">
+<h1 local-id=3D"9ca492014a41" id=3D"LMXContentLinuxInstallationGuide-IfAppI=
+magewon'topen"><strong>If AppImage won't open</strong></h1>
+<p local-id=3D"e01982404a8f">Install:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">sudo ap=
+t install libfuse2</pre>
+</div>
+</div>
+<p local-id=3D"901cafdeb9cb">(very common on Ubuntu 22/24)</p>
+<hr local-id=3D"3752bb21-9a59-4ed9-8fba-a262f95cb0bc">
+<h1 local-id=3D"ea50ddfc11ee" id=3D"LMXContentLinuxInstallationGuide-Import=
+antNote">Important Note</h1>
+<p local-id=3D"e219e2abd1ef">Since this is AppImage:<br>
+ =E2=9C=85 Portable<br>
+ =E2=9C=85 Easy to test</p>
+<p local-id=3D"e6e249a9f564">BUT:<br>
+ =E2=9A=A0=EF=B8=8F Linux version may not be actively maintained.</p>
+<hr local-id=3D"b55ef876-c94f-458a-8aa2-224a6c176cc6">
+<h1 local-id=3D"05755e87fa92" id=3D"LMXContentLinuxInstallationGuide-Recomm=
+endedUbuntuVersion">Recommended Ubuntu Version</h1>
+<p local-id=3D"3a43d4befed3">Best compatibility:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">Ubuntu =
+22.04 LTS</pre>
+</div>
+</div>
+<hr local-id=3D"74acee6d-13d9-4d63-9f2a-2c21533407d6">
+<h1 local-id=3D"772703c2cfb0" id=3D"LMXContentLinuxInstallationGuide-FinalC=
+ommandSummary">Final Command Summary</h1>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">chmod +=
+x mac-media-player-1.0.35_SR.AppImage
+./mac-media-player-1.0.35_SR.AppImage</pre>
+</div>
+</div>
+    </div>
+</body>
+</html>
+------=_Part_80_839740360.1780547104145--
