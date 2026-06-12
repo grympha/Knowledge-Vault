@@ -1,0 +1,6 @@
+# Raw source and archive files — processed, not needed in repo
+archive/
+source/
+
+# Obsidian local state
+.obsidian/workspace.json
